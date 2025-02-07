@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block header %}
+  <h1>{% block title %}Teachers{% endblock %}</h1>
+{% endblock %}
+
+{% block content %}
+  <table>
+    <tr>
+      <th>Naam</th>
+      <th>Leerroute</th>
+    </tr>
+    <tbody>
+      {% for teacher in teachers %}
+        <tr>
+          <td><a href="{{ url_for('teachers.view', teacher_name=teacher.name) }}">{{ teacher.name }}</a></td>
+          <td>{{ teacher.leerroute.value }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <button>
+    <a href="{{ url_for('teachers.create') }}">Toevoegen</a>
+  </button>
+{% endblock %}

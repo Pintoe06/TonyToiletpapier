@@ -1,0 +1,37 @@
+{% extends 'base.html' %} 
+
+{% block header %}
+<h1>{% block title %}Learning Events{% endblock %}</h1>
+{% endblock %} 
+
+{% block content %}
+<table>
+  <tr>
+    <th>Omschrijving</th>
+    <th>Datum</th>
+    <th>Leraar</th>
+    <th>Duur</th>
+  </tr>
+  <tbody>
+    {% for event in events %}
+    <tr>
+      <td>
+        <a href="{{ url_for('events.view', event_id=event.id) }}">{{ event.description }}</a>
+      </td>
+      <td>{{ event.date }}</td>
+      <td>
+        {% if event.teacher %}
+        <a href="{{ url_for('teachers.view', teacher_name=event.teacher) }}">{{ event.teacher }}</a>
+        {% else %}
+        <span>No Teacher Assigned</span>
+        {% endif %}
+      </td>
+      <td>{{ event.period }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<button>
+  <a href="{{ url_for('events.create') }}">Toevoegen</a>
+</button>
+{% endblock %}

@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block header %}
+<h1>{% block title %}Leraar{% endblock %}</h1>
+{% endblock %}
+
+{% block content %}
+<table>
+  <tr>
+    <td class="fitwidth">Leraar</td>
+    <td>{{ teacher.name }}</td>
+  </tr>
+  <tr>
+    <td class="fitwidth">Leerroute</td>
+    <td>{{ teacher.leerroute }}</td>
+  </tr>
+  <tr>
+    <td class="fitwidth">Learn Events</td>
+    {% for event in teacher.events %}
+        <td>{{ event.description }}</td>
+    {% endfor %}
+  </tr>
+  <tr>
+    <td>
+      <a href="{{ url_for('teachers.view', teacher_name=teacher.name) }}">Wijzigen</a>
+    </td>
+
+    <td>
+      <form
+        method="POST"
+        action="{{ url_for('teachers.view', teacher_name=teacher.name) }}"
+      >
+        <button
+          type="submit"
+          value="Verwijderen"
+          onclick="return confirm('Are you sure you want to delete this entry?')"
+        >
+          Verwijderen
+        </button>
+      </form>
+    </td>
+  </tr>
+</table>
+{% endblock %}

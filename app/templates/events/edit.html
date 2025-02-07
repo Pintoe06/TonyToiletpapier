@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block header %} 
+  <h1>{% block title %}{% if event %}Wijzigen{% else %}Toevoegen{% endif %}{% endblock %}</h1>
+{% endblock %} 
+
+{% block content %}
+<form method="post">
+  <table>
+    <tr>
+      <td class="fitwidth">Omschrijving</td>
+      <td>
+        <input
+          type="text"
+          name="description"
+          value="{{ event.description if event else 'online les' }}"
+          required
+        />
+      </td>
+    </tr>
+    <tr>
+      <td class="fitwidth">Datum</td>
+      <td>
+        <input
+          type="date"
+          name="date"
+          value="{{ event.date.strftime('%Y-%m-%d') if event }}"
+          required
+        />
+      </td>
+    </tr>
+    <tr>
+      {% if event %}
+      <td><button type="submit">Opslaan</button></td>
+      <td>
+        <a href="{{ url_for('events.view', event_id=event.id) }}">Terug</a>
+      </td>
+      {% else %}
+      <td><button type="submit">Opslaan</button></td>
+      <td><a href="{{ url_for('events.index') }}">Annuleren</a></td>
+      {% endif %}
+    </tr>
+  </table>
+</form>
+{% endblock %}
