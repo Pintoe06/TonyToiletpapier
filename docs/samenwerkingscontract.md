@@ -153,6 +153,9 @@ Tijdsgebonden:\
 
  ---
 
+#### teamlid 4
+---
+
 Voornaamste Leerdoel op de Professional skills, SMART geformuleerd
  
 #### Teamlid 1:
@@ -174,6 +177,8 @@ Realistisch:\
 
 Tijdgebonden:\
  Mijn planning moet vanaf de start van het project actief zijn en tot de eindpresentatie goed worden bijgehouden.
+
+ ---
  
 #### Teamlid 2:
 Jamie:\
@@ -195,8 +200,12 @@ Realistisch:\
 
 Tijdgebonden:\
  Het wordt behaald in de volgende sprint.
+
+ ---
 #### Teamlid 3:
-Afspraken over hoe je elkaar gaat helpen om de leerdoelen te behalen.
+---
+#### teamlid 4
+---
  
 ### Handtekeningen:
 Flint Naafs\
