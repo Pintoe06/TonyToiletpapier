@@ -1,10 +1,10 @@
-Notulen voor het eerste gesprek met het bedrijf.
-
+# Notulen voor het eerste gesprek met het bedrijf.
+## introductie
 waarvoor hebben we deze opleiding gekozen en wat vinden we er leuk aan.
 
 Stefan: 2-3 jaar bezig met software. passie gekregen voor software dankzij goeie mentor.
 
-Dion: 
+Dion: 2 jaar bij de rechtbank gewerkt en hier erachter gekomen dat ik toch wel een hbo wil. HIerdoor gaan kijken wat ik wil doen op hbo en zo hier uitgekomen.
 
 Jamie: middelebare school pps website gebouwd. wist niet zoveel van coderen en daar passie in gevonden.
 
@@ -14,29 +14,31 @@ volwassen opleiding gedaan mbo. creativiteit verder willen gaan en zo bij de hva
 mass product toilet papier
 gebruik naar beneden brengen en op een duurzame manier. bewust worden van toilet papier gebruik
 10-20% minder in het toilet papier.
-een start up
-
-communiceren met oude groepje en kijken naar wat er al gemaakt is (wat nog niet werkt)
-verdiepen in wat er al gemaakt is.
-
-mee kijken met de andere leergroep.
-
-website bij plug en play. bij een webshop. spel inplenteren in die webshop. in utrecht.
-
-een spel op die website zetten die goed uitlegt de duurzaamheid van toilet papier voor kleine kinderen.
-van een boom kappen naar de fabriek enzo.
-plug en play.
-
-mee nemen naar plug en play in utrecht.
+toilless paper is een start up.
 
 paulien heeft in Amerika gewerkt aan films gewerkt.
 en daar dikke wc rollen gevonden en daar info over gezocht.
 iemand heeft niet bedacht om het op een goeie manier te doen.
 
+## stappen wat we gaan doen
+communiceren met oude groepje en kijken naar wat er al gemaakt is (wat nog niet werkt)
+verdiepen in wat er al gemaakt is.
+mee kijken met de andere leergroep.
+oude groepje hebben een game gemaakt en daar kunnen we verder naar kunnen kijken.
+
+website bij plug en play voor een webshop. spel inplenteren in die webshop. hun zijn gevestigd in utrecht.
+
+een spel op die website zetten die goed uitlegt de duurzaamheid van toilet papier voor kleine kinderen.
+van een boom kappen naar de fabriek enzo.
+plug en play.
+
+mee gaan naar plug en play in utrecht.
+
 inlog voor de webshop kunnen we krijgen. contact persoon jelle
 
 na het spel gemaakt te hebben hoe krijgen we het dan op de website.
 
+## overleggen
 een sprint review in utrecht op kantoor of hier op de hva.
 
 digitaal overleggen. in verband met dat ze weg is voor een film.
@@ -48,6 +50,7 @@ goed communiceren met terugkoppeling om te zien of alles goed gaat.
 afspreken bij de agentsie om te zien hoe dat allemaal loopt.
 reclamebureau.
 
+## game
 oude groepje hebben een game gemaakt en daar kunnen we verder naar kunnen kijken.
 
 het spel kunnen jullie aanpassen.
@@ -99,6 +102,7 @@ deels opnieuw bedenken van het spel.
 
 een demo met tekststack dat het werkt in plug en play.
 
+## planning
 een timeline tot juni en bedenken wat we wanneer moeten maken.
 vanuit juni terug werken wat we willen hebben.
 
@@ -108,7 +112,8 @@ groepsapp aanmaken. gamedocument (het idee)
 leerprocess met het oude groepje
 zij hebben getest op een basisschool met kleine kinderen van 2-4
 
-cartoon 
+## ideeën voor de game
+cartoon style
 
 zoals mario een pijp maar dan nu een wc om in het riool te komen en daar items kan oppakken zodat het riool niet verstopt raakt en hier krijg je punten van.
 
