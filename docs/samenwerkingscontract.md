@@ -155,6 +155,28 @@ Tijdsgebonden:\
 
 #### teamlid 4
 ---
+Dion:\
+Ik wil beter worden in Scrum werken.
+ 
+Specifiek:\
+ Ik wil mijn vaardigheden in Scrum verbeteren door actief deel te nemen aan stand-ups en retrospectives binnen dit project.
+ 
+Meetbaar:\
+ Ik neem deel aan minimaal 90% van de geplande stand-ups en retrospectives en lever per retrospective minstens één onderbouwde bijdrage.
+ 
+Acceptabel:\
+ Dit leerdoel helpt mij beter samen te werken binnen het team en draagt bij aan een efficiënter ontwikkelproces.
+ 
+Realistisch:\
+ Het bijwonen van stand-ups en retrospectives past binnen mijn rol en de planning van het project.
+ 
+Tijdsgebonden:\
+ Dit doel wil ik bereiken binnen de looptijd van dit project, met een evaluatie aan het einde van elke sprint.
+
+ ---
+
+
+---
 
 Voornaamste Leerdoel op de Professional skills, SMART geformuleerd
  
@@ -206,7 +228,27 @@ Tijdgebonden:\
 ---
 #### teamlid 4
 ---
- 
+Dion:\
+Ik wil graag erop letten dat ik minder snel wordt afgeleid. Ik heb iets teveel moeite om mijn aandacht erbij te houden wanneer ik wordt afgeleid.
+
+
+Specifiek:\
+ Leg mijn telefoon weg tijdens schoolwerk en zorg voor een stille werkplek om afleidingen te minimaliseren.  
+
+Meetbaar:\
+ Beperk het aantal keren afgeleid raken tot maximaal 2 keer per uur.  
+
+Acceptabel:\
+ Gebruik hulpmiddelen zoals het scherm van de telefoon naar beneden leggen, noise-cancelling muziek, en ergens even apart gaan zitten. Dit helpt mij om meer gefocust te blijven.
+
+Realistisch:\
+ Door nog bewuster om te gaan met mijn werkomgeving en afleidingen te verminderen, is dit haalbaar binnen mijn studieroutine.  
+
+Tijdsgebonden:\
+ Tegen het einde van dit semester is afleidingsvrij werken een vaste gewoonte geworden.
+
+---
+
 ### Handtekeningen:
 Flint Naafs\
 Jamie Beekhuizen\
