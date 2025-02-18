@@ -1,7 +1,12 @@
 # gespreks items
 
+### voor onzelf
+
 - niet over ons heen laten lopen
 - verwachtingsmanagen
+
+---
+### voor het gesprek
 
 - visie van het project aangeven "wat hebben wij voor ogen"
 - de grafische ontwerping hebben we uit handen gegeven en kan anders lopen dan verwacht
