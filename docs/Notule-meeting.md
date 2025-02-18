@@ -6,7 +6,7 @@ Tijdens dit gesprek hebben we besproken waarom we voor deze opleiding hebben gek
 - **Stefan**: Heeft 2-3 jaar ervaring met softwareontwikkeling en heeft dankzij een goede mentor een passie voor software gekregen.
 - **Dion**: Heeft 2 jaar bij de rechtbank gewerkt en is daar tot de conclusie gekomen dat hij graag een hbo-opleiding wil volgen. Na onderzoek heeft hij voor deze opleiding gekozen.
 - **Jamie**: Heeft op de middelbare school een PPS-website gebouwd. Had destijds weinig kennis van programmeren, maar ontdekte hierin een passie.
-- **Flint**: Speelde als kind al veel computerspellen en werd op 12-jarige leeftijd geïntroduceerd bij een codeconventie. Heeft twee van de drie jaar op het Media College afgerond en later een mbo-opleiding gevolgd. Wil zijn creativiteit verder ontwikkelen en is zo bij de HvA terechtgekomen.
+- **Flint**: Speelde als kind al veel computerspellen en werd op 12-jarige leeftijd geïntroduceerd bij een codeconventie. Heeft twee van de drie jaar op het Media College afgerond en later een hbo-opleiding gevolgd. Wil zijn creativiteit verder ontwikkelen en is zo bij de HvA terechtgekomen.
 
 ## Project: Toilless Paper
 Het bedrijf Toilless Paper richt zich op het verminderen van toiletpapiergebruik op een duurzame manier en het vergroten van bewustwording hierover. Hun doel is om het gebruik met 10-20% te verminderen.
