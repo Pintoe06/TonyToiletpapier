@@ -24,15 +24,15 @@ Alles in de UI heeft dezelfde cartoon-stijl en vrolijke kleuren als de rest van 
 
 Voorbeeld Titelscherm:
 
-![](Tony.jpg)
-![](Titel2.png)
+![](images/beginscreen-titel-idee.jpgbeginscreen-titel-idee.jpg)
+![](images/beginscreen.pngbeginscreen.png)
 <br>
 <br>
 
 Voorbeeld Quiz:
-![](quiz.jpg)
+![](images/checkpoint-quiz.jpg)
 
 
 
 Voorbeeld UserInterface:
-![](visie.jpg)
+![](images/visie.jpg)
