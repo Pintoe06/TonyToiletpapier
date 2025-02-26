@@ -231,7 +231,6 @@ Tijdgebonden:\
 Dion:\
 Ik wil graag erop letten dat ik minder snel wordt afgeleid. Ik heb iets teveel moeite om mijn aandacht erbij te houden wanneer ik wordt afgeleid.
 
-
 Specifiek:\
  Leg mijn telefoon weg tijdens schoolwerk en zorg voor een stille werkplek om afleidingen te minimaliseren.  
 
@@ -253,3 +252,4 @@ Tijdsgebonden:\
 Flint Naafs\
 Jamie Beekhuizen\
 
+Dion Roos\
