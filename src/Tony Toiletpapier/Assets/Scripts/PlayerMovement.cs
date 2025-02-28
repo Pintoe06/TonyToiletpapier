@@ -10,12 +10,14 @@ public class PlayerMovement : MonoBehaviour
     // Movement properties
     [SerializeField] private float movementSpeed;
     [SerializeField] private float jumpForce;
+
     private float moveX;
     private bool isJumping;
+    private bool isGrounded;
 
     // Collision properties
     [SerializeField] private Vector2 boxCastSize;
-    [SerializeField] private float boxCastDistance;
+    [SerializeField] private float rayCastDistance;
     [SerializeField] private LayerMask groundLayer;
 
     private void Awake()
@@ -25,6 +27,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        Debug.DrawRay(transform.position, -transform.up * rayCastDistance, Color.red);
         HandleMovement();
     }
      
@@ -32,11 +35,12 @@ public class PlayerMovement : MonoBehaviour
     {
         HandleInput();
         ApplyMovement();
+        isGrounded = Physics2D.Raycast(transform.position, -transform.up, rayCastDistance, groundLayer); 
     }
 
     private void HandleInput()
     {
-        moveX = Input.GetAxis("Horizontal");
+        moveX = Input.GetAxisRaw("Horizontal");
         isJumping = Input.GetKey(KeyCode.Space);
     }
 
@@ -44,6 +48,7 @@ public class PlayerMovement : MonoBehaviour
     {
         Walk();
         Jump();
+        ApplyVelocityCap();
     }
 
     private void Walk()
@@ -53,21 +58,14 @@ public class PlayerMovement : MonoBehaviour
 
     private void Jump()
     {
-        if (isJumping && IsGrounded())
+        if (isJumping && isGrounded)
         {
             rigidBody.linearVelocityY = jumpForce;
         }
     }
 
-    private bool IsGrounded()
+    private void ApplyVelocityCap()
     {
-        bool collisionWithGroundLayer = Physics2D.BoxCast(transform.position, boxCastSize, 0, -transform.up, boxCastDistance, groundLayer);
-        return collisionWithGroundLayer;
-    }
-
-    private void OnDrawGizmos()
-    {
-        Gizmos.color = Color.blue;
-        Gizmos.DrawWireCube(transform.position-transform.up * boxCastDistance, boxCastSize);
+        rigidBody.linearVelocityY = Mathf.Clamp(rigidBody.linearVelocityY, -jumpForce, jumpForce);
     }
 }
