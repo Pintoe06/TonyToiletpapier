@@ -38,7 +38,7 @@
               "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAQwCwAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-25T10:54:39.222Z",
+              "WhenOpened": "2025-02-26T12:28:03.603Z",
               "EditorCaption": ""
             },
             {
@@ -51,7 +51,21 @@
               "RelativeToolTip": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
               "ViewState": "AgIAAO0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-25T10:48:37.755Z"
+              "WhenOpened": "2025-02-26T12:21:13.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerInput.cs",
+              "DocumentMoniker": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "ToolTip": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "ViewState": "AgIAAPoIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T10:48:37.755Z",
+              "EditorCaption": ""
             }
           ]
         }
