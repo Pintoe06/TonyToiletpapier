@@ -42,6 +42,7 @@ public class PlayerMovement : MonoBehaviour
     {
         moveX = Input.GetAxisRaw("Horizontal");
         isJumping = Input.GetKey(KeyCode.Space);
+        isGrounded = Physics2D.Raycast(transform.position, -transform.up, rayCastDistance, groundLayer);
     }
 
     private void ApplyMovement()
