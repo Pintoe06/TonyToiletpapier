@@ -12,11 +12,12 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float movementSpeed;
     [SerializeField] private float jumpForce;
     [SerializeField] private int jumps;
-    private int jumpCounter = 0;
 
+    private int jumpCounter = 0;
     private float moveX;
     private bool isJumping;
     private bool isGrounded;
+    private bool canJump;
 
     // Collision properties
     [SerializeField] private Vector2 boxCastSize;
@@ -64,7 +65,11 @@ public class PlayerMovement : MonoBehaviour
     private void Jump()
     {
 
-        if (isGrounded) { jumpCounter = 0; }
+        if (isGrounded && canJump == false) { 
+            jumpCounter = 0;
+            canJump = true;
+        }
+        if (!isGrounded) { canJump = false; }
 
         if (isJumping && jumpCounter < jumps)
         {
