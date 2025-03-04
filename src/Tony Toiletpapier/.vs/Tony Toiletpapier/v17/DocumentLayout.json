@@ -1,17 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\",
+  "WorkspaceRootPath": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.shadergraph@afc42d8f5d23\\Editor\\Drawing\\MaterialGraphEditWindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.shadergraph@afc42d8f5d23\\Editor\\Drawing\\MaterialGraphEditWindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|c:\\users\\stefa\\onedrive\\bureaublad\\hbo-ict\\projecten\\combi-project\\wiisaariiwee62\\src\\tony toiletpapier\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -22,17 +18,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MaterialGraphEditWindow.cs",
-              "DocumentMoniker": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.shadergraph@afc42d8f5d23\\Editor\\Drawing\\MaterialGraphEditWindow.cs",
-              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.shadergraph@afc42d8f5d23\\Editor\\Drawing\\MaterialGraphEditWindow.cs",
-              "ToolTip": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.shadergraph@afc42d8f5d23\\Editor\\Drawing\\MaterialGraphEditWindow.cs",
-              "RelativeToolTip": "Library\\PackageCache\\com.unity.shadergraph@afc42d8f5d23\\Editor\\Drawing\\MaterialGraphEditWindow.cs",
-              "ViewState": "AgIAAHUBAAAAAAAAAIAwwIgBAAAQAAAAAAAAAA==",
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCwAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-02-26T12:28:03.603Z",
               "EditorCaption": ""
@@ -40,12 +44,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "PlayerMovement.cs",
-              "DocumentMoniker": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
-              "ToolTip": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
-              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "PlayerInput.cs",
+              "DocumentMoniker": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "ToolTip": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-02-26T12:21:13.951Z",
               "EditorCaption": ""

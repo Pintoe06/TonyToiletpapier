@@ -1,12 +1,25 @@
+using System;
+using System.Security.Cryptography;
 using UnityEngine;
+using UnityEngine.InputSystem.LowLevel;
 
 public class PlayerMovement : MonoBehaviour
 {
     private Rigidbody2D rigidBody;
-    [SerializeField] private float speed;
-    private Vector2 moveX;
-    private Vector2 moveY;
-    
+
+    // Movement properties
+    [SerializeField] private float movementSpeed;
+    [SerializeField] private float jumpForce;
+
+    private float moveX;
+    private bool isJumping;
+    private bool isGrounded;
+
+    // Collision properties
+    [SerializeField] private Vector2 boxCastSize;
+    [SerializeField] private float rayCastDistance;
+    [SerializeField] private LayerMask groundLayer;
+
     private void Awake()
     {
         rigidBody = GetComponent<Rigidbody2D>();
@@ -14,18 +27,46 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        Debug.DrawRay(transform.position, -transform.up * rayCastDistance, Color.red);
         HandleMovement();
     }
      
     private void HandleMovement()
     {
-        moveX = new Vector2(Input.GetAxis("Horizontal") * speed, rigidBody.linearVelocity.y);
-        rigidBody.linearVelocity = moveX;
+        HandleInput();
+        ApplyMovement();
+        isGrounded = Physics2D.Raycast(transform.position, -transform.up, rayCastDistance, groundLayer); 
+    }
 
-        if (Input.GetKey(KeyCode.Space)) 
+    private void HandleInput()
+    {
+        moveX = Input.GetAxisRaw("Horizontal");
+        isJumping = Input.GetKey(KeyCode.Space);
+        isGrounded = Physics2D.Raycast(transform.position, -transform.up, rayCastDistance, groundLayer);
+    }
+
+    private void ApplyMovement()
+    {
+        Walk();
+        Jump();
+        ApplyVelocityCap();
+    }
+
+    private void Walk()
+    {
+        rigidBody.linearVelocityX = moveX * movementSpeed;
+    }
+
+    private void Jump()
+    {
+        if (isJumping && isGrounded)
         {
-            moveY = new Vector2(rigidBody.linearVelocity.x, speed);
-            rigidBody.linearVelocity = moveY;
+            rigidBody.linearVelocityY = jumpForce;
         }
+    }
+
+    private void ApplyVelocityCap()
+    {
+        rigidBody.linearVelocityY = Mathf.Clamp(rigidBody.linearVelocityY, -jumpForce, jumpForce);
     }
 }
