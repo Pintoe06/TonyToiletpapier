@@ -1,4 +1,5 @@
 using System;
+using System.Runtime.CompilerServices;
 using System.Security.Cryptography;
 using UnityEngine;
 using UnityEngine.InputSystem.LowLevel;
@@ -10,10 +11,13 @@ public class PlayerMovement : MonoBehaviour
     // Movement properties
     [SerializeField] private float movementSpeed;
     [SerializeField] private float jumpForce;
+    [SerializeField] private int jumps;
 
+    private int jumpCounter = 0;
     private float moveX;
     private bool isJumping;
     private bool isGrounded;
+    private bool canJump;
 
     // Collision properties
     [SerializeField] private Vector2 boxCastSize;
@@ -29,6 +33,7 @@ public class PlayerMovement : MonoBehaviour
     {
         Debug.DrawRay(transform.position, -transform.up * rayCastDistance, Color.red);
         HandleMovement();
+        Debug.Log(jumpCounter);
     }
      
     private void HandleMovement()
@@ -41,7 +46,7 @@ public class PlayerMovement : MonoBehaviour
     private void HandleInput()
     {
         moveX = Input.GetAxisRaw("Horizontal");
-        isJumping = Input.GetKey(KeyCode.Space);
+        isJumping = Input.GetKeyDown(KeyCode.Space);
         isGrounded = Physics2D.Raycast(transform.position, -transform.up, rayCastDistance, groundLayer);
     }
 
@@ -59,8 +64,16 @@ public class PlayerMovement : MonoBehaviour
 
     private void Jump()
     {
-        if (isJumping && isGrounded)
+
+        if (isGrounded && canJump == false) { 
+            jumpCounter = 0;
+            canJump = true;
+        }
+        if (!isGrounded) { canJump = false; }
+
+        if (isJumping && jumpCounter < jumps)
         {
+            jumpCounter++;
             rigidBody.linearVelocityY = jumpForce;
         }
     }
@@ -70,3 +83,4 @@ public class PlayerMovement : MonoBehaviour
         rigidBody.linearVelocityY = Mathf.Clamp(rigidBody.linearVelocityY, -jumpForce, jumpForce);
     }
 }
+ 

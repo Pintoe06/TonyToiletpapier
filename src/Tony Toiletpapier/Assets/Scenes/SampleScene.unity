@@ -433,6 +433,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   movementSpeed: 7
   jumpForce: 15
+  jumps: 2
   boxCastSize: {x: 1.03, y: 0.12}
   rayCastDistance: 0.55
   groundLayer:
