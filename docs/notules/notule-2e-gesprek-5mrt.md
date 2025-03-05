@@ -1,46 +1,39 @@
 # Notulen 5 maart
-## dit hebben wij laten zien
-het verhaal van het spel met de demo
-ranglijst nog niet af
-speluitleg kort en krachtig
-spel starten met uitleg van het verhaal
-bewegingen werken
 
-## 
-toilet rol wordt nog kleiner en duidelijkheid in het verhaal.
-Kinderen van ongeveer 4 jaar. Kinderen die leren om naar het toilet te gaan.
-de vragen mengen met potty training en misschien voor kinderen en ouders.
-spelende wijze van activeren voor kinderen om leerzaam te maken.
-kleurige cartoonachtige vibe.
-starten in het Nederlands.
+## Presentatie van de voortgang
+- Het verhaal van het spel met de demo laten zien.
+- Ranglijst is nog niet af.
+- Speluitleg is kort en krachtig gehouden.
+- Spel start met uitleg van het verhaal.
+- Bewegingen werken naar behoren.
 
-### game ideeën
-Je begint tussen de bomen.
+## Feedback en aanpassingen
+- De toiletrol wordt nog kleiner voor meer duidelijkheid in het verhaal.
+- Gericht op kinderen van ongeveer 4 jaar die leren naar het toilet te gaan.
+- De vragen mengen met potty training, mogelijk zowel voor kinderen als ouders.
+- Spelenderwijs activeren om het leerzaam te maken.
+- Kleurige, cartoonachtige vibe hanteren.
+- Starten in het Nederlands.
 
-we moeten kijken naar hoe we kinderen connectie kunnen maken met bomen en toilet papier.
-Hoe ga je vertellen wat het verschil is tussen tony en een normale toilet rol
-even goed uitschrijven hoe het verhaal gaat.
-verhaal lijn aanpassen naar bomen redden.
+## Game ideeën
+- Je begint tussen de bomen.
+- Manier vinden om kinderen een connectie te laten maken tussen bomen en toiletpapier.
+- Verschil tussen Tony en een normale toiletrol duidelijk maken.
+- Verhaallijn aanpassen naar het redden van bomen.
+- Nieuwe objecten verzinnen die je door het level kan oppakken.
+- In plaats van papier of muntjes, blaadjes gebruiken die uit een boom zijn gevallen.
+- Levensmechanisme uitwerken: visualiseren hoe de rol smaller wordt naarmate je beter speelt.
+- Start met 100 bomen en maak hier 3 dikke rollen van.
+- Missie: zo min mogelijk toiletpapier verbruiken en zoveel mogelijk bomen overhouden.
+- Scoreberekening: afhankelijk van aantal keren doodgaan, tijdsduur en het aantal opgepakte blaadjes.
 
-Even iets anders verzinnen voor wat je kan oppakken door het level.
-Inplaats van papier of muntjes gebruiken we blaadjes die uit een boom zijn gevallen.
+## Vragen over het project
+- Kan de naam nog veranderen om verwarring met Tony Chocolonely te voorkomen?
+- Ideeën genereren via ChatGPT voor een naam voor het hoofdpersonage.
+- Is het spel alleen voor kinderen of ook bedoeld om samen met ouders te spelen?
 
-We moeten even goed kijken naar wat we willen gebruiken als levens.
-tekeningen voor dat de rol smaller wordt naarmate je goed gaat in het spel.
-je begint met 100 bomen en hiermaak je 3 dikke rollen 
-de missie is minder verbruik van toilet papier.
-zoveel mogelijk bomen overhouden.
-
-Score behalen wordt berekend door hoevaak je doodgaat, de tijd die je erover doet en hoeveel blaadjes je oppakt.
-
-### vragen over het project
-kan de naam nog altijd anders. zodat de naam niet overeenkomt met Tony chocolony.
-even chatgpt doorgooien voor een naam voor de hoofdrol:
-alleen voor kinderen of dat het samen met hun ouders is.
-
-
-### planning
-ELKE WOENSDAG 14 uur een meeting
-een afspraak met plug & play
-designbedrijf 
+## Planning
+- **ELKE WOENSDAG 14:00 uur** een meeting.
+- Een afspraak maken met Plug & Play.
+- Samenwerken met een designbedrijf.
 
