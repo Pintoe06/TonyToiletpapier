@@ -62,14 +62,12 @@ public class PlayerMovement : MonoBehaviour
 
     private void Jump()
     {
-        if (isGrounded && canJump == false)
+        canJump = isGrounded && canJump;
+
+        if (isGrounded && !canJump)
         {
             jumpCounter = 0;
             canJump = true;
-        }
-        if (!isGrounded) 
-        { 
-            canJump = false; 
         }
 
         if (isJumping && jumpCounter < jumps)
