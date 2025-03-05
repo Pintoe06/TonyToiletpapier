@@ -62,7 +62,6 @@ public class PlayerMovement : MonoBehaviour
 
     private void Jump()
     {
-        // Reset jump counter if grounded
         if (isGrounded && canJump == false)
         {
             jumpCounter = 0;
