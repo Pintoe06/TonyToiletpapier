@@ -1,13 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\",
+  "WorkspaceRootPath": "C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|c:\\users\\stefa\\onedrive\\bureaublad\\hbo-ict\\projecten\\combi-project\\wiisaariiwee62\\src\\tony toiletpapier\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|c:\\users\\flint\\desktop\\hboict\\projecten\\wiisaariiwee62\\src\\tony toiletpapier\\assets\\scripts\\scenenavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scenenavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D27A272-B365-1006-1848-C8689C55B6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,36 +22,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PlayerMovement.cs",
-              "DocumentMoniker": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
-              "ToolTip": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
-              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAQwCwAAABoAAAAAAAAAA==",
+              "Title": "SceneNavigator.cs",
+              "DocumentMoniker": "C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\SceneNavigator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SceneNavigator.cs",
+              "ToolTip": "C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\SceneNavigator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SceneNavigator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-26T12:28:03.603Z",
+              "WhenOpened": "2025-03-04T15:49:24.778Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "PlayerInput.cs",
-              "DocumentMoniker": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "DocumentMoniker": "C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
               "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
-              "ToolTip": "C:\\Users\\stefa\\OneDrive\\Bureaublad\\HBO-ICT\\projecten\\combi-project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
+              "ToolTip": "C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
               "RelativeToolTip": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
               "ViewState": "AgIAAO0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -56,16 +52,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PlayerInput.cs",
-              "DocumentMoniker": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
-              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
-              "ToolTip": "C:\\Users\\dionr\\OneDrive - HvA\\HVA\\leerjaar 1 semester 2\\gemengd project\\wiisaariiwee62\\src\\Tony Toiletpapier\\Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
-              "RelativeToolTip": "Library\\PackageCache\\com.unity.inputsystem@ea5ab5b33a26\\InputSystem\\Plugins\\PlayerInput\\PlayerInput.cs",
-              "ViewState": "AgIAAPoIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\Flint\\Desktop\\HboIct\\Projecten\\wiisaariiwee62\\src\\Tony Toiletpapier\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCwAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-25T10:48:37.755Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-02-26T12:28:03.603Z"
             }
           ]
         }
