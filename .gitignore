@@ -206,10 +206,6 @@ UserSettings/
 *.compute
 *.cginc
 
-# Ignore Unity-generated metadata files (Do **not** ignore these)
-# These files are essential for Unity to track assets
-*.meta
-
 # Ignore built assets
 Assets/StreamingAssets/
 Assets/AssetBundles/
