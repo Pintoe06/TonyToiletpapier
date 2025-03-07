@@ -1,0 +1,84 @@
+using System.Runtime.CompilerServices;
+using NUnit.Framework;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class PlayerHealth : MonoBehaviour
+
+{
+
+    [SerializeField] private GameObject _heartPrefab;
+    [SerializeField] private Transform _heartContainer;
+    [SerializeField] public int maxHealth;
+    [SerializeField] private float rayCastDistance;
+    [SerializeField] private LayerMask EnemyLayer;
+    private bool isHit;
+
+    public int currentHealth;
+    private int currentHearts = 0;
+    private bool NoDamage = true;
+
+
+    private List<GameObject> _hearts = new List<GameObject>();
+
+    void Start()
+    {
+        currentHealth = maxHealth;
+        UpdateHearts();
+    }
+
+    void Update()
+    {
+        Debug.DrawRay(transform.position, -transform.right * rayCastDistance, Color.red, 99999999);
+        Debug.DrawRay(transform.position, transform.right * rayCastDistance, Color.red, 999999999);
+        isHit = Physics2D.Raycast(transform.position, -transform.right, rayCastDistance, EnemyLayer) ||
+        Physics2D.Raycast(transform.position, transform.right, rayCastDistance, EnemyLayer);
+        ;
+
+        UpdateHearts();
+        TakeDamage();
+        Debug.Log(isHit);
+
+
+    }
+
+    private void UpdateHearts()
+    {
+        while (currentHearts < currentHealth && currentHearts < maxHealth)
+        {
+            _hearts.Add(Instantiate(_heartPrefab, _heartContainer));
+            currentHearts++;
+        }
+
+        while (currentHearts > currentHealth)
+        {
+            currentHearts--;
+            Destroy(_hearts[currentHearts]);
+            _hearts.RemoveAt(currentHearts);
+        }
+
+
+
+    }
+
+    public void TakeDamage()
+    {
+        if (isHit && NoDamage)
+        {
+            currentHealth--;
+            NoDamage = false;
+        }
+        if (!isHit)
+        {
+            NoDamage = true;
+        }
+        if (currentHealth == 0)
+        {
+            UnityEditor.EditorApplication.isPlaying = false;
+
+        }
+
+    }
+}
+
+
