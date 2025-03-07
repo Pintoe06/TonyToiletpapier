@@ -1,4 +1,4 @@
-qw  using UnityEngine;
+using UnityEngine;
 
 public class PlayerDamage : MonoBehaviour
 {
