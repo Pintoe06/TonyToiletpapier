@@ -267,7 +267,7 @@ GameObject:
   - component: {fileID: 1157055101}
   - component: {fileID: 1157055100}
   - component: {fileID: 1157055099}
-  m_Layer: 6
+  m_Layer: 7
   m_Name: Platform (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -588,6 +588,10 @@ MonoBehaviour:
   _heartPrefab: {fileID: 6154281113711219931, guid: d09e8033c3e4f3a4082ad3aaa4799fd9, type: 3}
   _heartContainer: {fileID: 1653288573}
   maxHealth: 3
+  rayCastDistance: 0.55
+  EnemyLayer:
+    serializedVersion: 2
+    m_Bits: 128
   currentHealth: 0
 --- !u!1 &1653288568
 GameObject:
@@ -939,3 +943,4 @@ SceneRoots:
   - {fileID: 1712029305}
   - {fileID: 1653288573}
   - {fileID: 1948727386}
+  - {fileID: 1157055101}
