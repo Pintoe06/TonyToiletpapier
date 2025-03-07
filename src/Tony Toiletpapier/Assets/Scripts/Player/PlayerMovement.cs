@@ -32,7 +32,6 @@ public class PlayerMovement : MonoBehaviour
     {
         Debug.DrawRay(transform.position, -transform.up * rayCastDistance, Color.red);
         HandleMovement();
-        Debug.Log(jumpCounter);
     }
 
     private void HandleMovement()
@@ -46,6 +45,7 @@ public class PlayerMovement : MonoBehaviour
         moveX = Input.GetAxisRaw("Horizontal");
         isJumping = Input.GetKeyDown(KeyCode.Space);
         isGrounded = Physics2D.Raycast(transform.position, -transform.up, rayCastDistance, groundLayer);
+
     }
 
     private void ApplyMovement()
