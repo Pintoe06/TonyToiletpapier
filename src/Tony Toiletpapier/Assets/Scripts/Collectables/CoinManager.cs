@@ -1,0 +1,31 @@
+using System.Runtime.InteropServices;
+using TMPro;
+using UnityEngine;
+
+public class CoinManager : MonoBehaviour
+{
+    public TMP_Text coinCounter; 
+    void Awake()
+    {
+        coinCounter = GetComponent<TMP_Text>();
+    }
+
+    public void AddCount()
+    {
+        int count = GetCurrentCount() + 1;
+
+        coinCounter.text = count.ToString() + " x";
+    }
+
+    private int GetCurrentCount()
+    {
+        string[] words = coinCounter.text.Split(' ') ;
+
+        if (int.TryParse(words[0], out int count))
+        {
+            return count;
+        }
+
+        return 0;
+    }
+}
