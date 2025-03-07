@@ -68,11 +68,13 @@ public class PlayerHealth : MonoBehaviour
             currentHealth--;
             NoDamage = false;
         }
+
         if (!isHit)
         {
             NoDamage = true;
         }
-        if (currentHealth == 0)
+
+        if (currentHealth < 1)
         {
             UnityEditor.EditorApplication.isPlaying = false;
 
