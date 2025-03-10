@@ -60,8 +60,12 @@ public class PlayerHealth : MonoBehaviour
 
 
     }
+   
 
-    public void TakeDamage()
+
+
+
+public void TakeDamage()
     {
         if (isHit && NoDamage)
         {
@@ -80,7 +84,10 @@ public class PlayerHealth : MonoBehaviour
 
         }
 
+
+
     }
+
 }
 
 
