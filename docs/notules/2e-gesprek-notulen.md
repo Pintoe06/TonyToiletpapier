@@ -37,4 +37,3 @@
 - Een afspraak maken met Plug & Play.
 - Samenwerken met een designbedrijf.
 
-test
