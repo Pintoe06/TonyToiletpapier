@@ -11,7 +11,8 @@ GameObject:
   - component: {fileID: 6780143130043780343}
   - component: {fileID: 2566226304052379341}
   - component: {fileID: 4862356140249400457}
-  - component: {fileID: 314839188228109954}
+  - component: {fileID: 5035907888877471305}
+  - component: {fileID: 535337970207427546}
   m_Layer: 0
   m_Name: Coin
   m_TagString: Coin
@@ -135,7 +136,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.3, y: 1.3}
   m_EdgeRadius: 0
---- !u!114 &314839188228109954
+--- !u!114 &5035907888877471305
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -144,6 +145,20 @@ MonoBehaviour:
   m_GameObject: {fileID: 2535828841710813677}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: addd0a4923ce08d4b822baa2e9db0611, type: 3}
+  m_Script: {fileID: 11500000, guid: bcbbd4ed3c9d9f34d97d049385b8f06e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  coinCounter: {fileID: 0}
+--- !u!114 &535337970207427546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2535828841710813677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c6219a634d3cd4f815b4d9a67c2016, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  colliderObject: {fileID: 0}
