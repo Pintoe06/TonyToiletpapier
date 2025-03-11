@@ -2,6 +2,7 @@ using System.Runtime.CompilerServices;
 using NUnit.Framework;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
 
@@ -80,7 +81,7 @@ public void TakeDamage()
 
         if (currentHealth < 1)
         {
-            UnityEditor.EditorApplication.isPlaying = false;
+            SceneManager.LoadScene("SampleScene");
 
         }
 

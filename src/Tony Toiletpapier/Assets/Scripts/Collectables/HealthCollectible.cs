@@ -18,6 +18,10 @@ public class HealthCollectible : MonoBehaviour
                 playerHealth.currentHealth++;
                 Destroy(gameObject);
             }
+            if (playerHealth.currentHealth >= 3)
+            {
+                Destroy(gameObject);
+            }
         }
     }
 }
