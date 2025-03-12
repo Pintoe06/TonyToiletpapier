@@ -1,22 +1,23 @@
+using System;
 using UnityEngine;
 
-public class Coin : MonoBehaviour
+public class PickUpSystem : MonoBehaviour
 {
-    CoinManager CoinManager;
+    public event Action pickUpEvent;
+    public Collider2D colliderObject;
 
     void Awake()
     {
         GetComponent<Collider2D>().isTrigger = true;
-        GameObject cointCounter = GameObject.FindWithTag("CoinCounter");
-        CoinManager = cointCounter.GetComponent<CoinManager>();
     }
 
     void OnTriggerEnter2D(Collider2D obj)
     {
         if (obj.CompareTag("Player"))
         {
+            colliderObject = obj;
+            pickUpEvent.Invoke();
             Destroy(gameObject);
-            CoinManager.AddCount();
         }
     }
 }
