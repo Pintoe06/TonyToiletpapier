@@ -2,10 +2,12 @@ using System.Runtime.CompilerServices;
 using NUnit.Framework;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
 
 {
+    CheckPoint CheckPoint;
 
     [SerializeField] private GameObject _heartPrefab;
     [SerializeField] private Transform _heartContainer;
@@ -23,6 +25,7 @@ public class PlayerHealth : MonoBehaviour
 
     void Start()
     {
+        CheckPoint = FindAnyObjectByType<CheckPoint>();
         currentHealth = maxHealth;
         UpdateHearts();
     }
@@ -37,7 +40,6 @@ public class PlayerHealth : MonoBehaviour
 
         UpdateHearts();
         TakeDamage();
-        Debug.Log(isHit);
 
 
     }
@@ -80,12 +82,9 @@ public void TakeDamage()
 
         if (currentHealth < 1)
         {
-            UnityEditor.EditorApplication.isPlaying = false;
-
+            SceneManager.LoadScene("SampleScene");
+            CheckPoint.respawnOnPoint();
         }
-
-
-
     }
 
 }
