@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class HealthCollectible : MonoBehaviour
+public class HealthManager : MonoBehaviour
 {
     private PlayerHealth playerHealth;
     private PickUpSystem pickUpSystem;
