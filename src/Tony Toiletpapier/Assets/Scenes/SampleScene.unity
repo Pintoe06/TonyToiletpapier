@@ -899,9 +899,9 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 5748248882176305125, guid: 0c411ad528fd1f4439f12a9d66457ad3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 1, y: 1}
@@ -919,7 +919,7 @@ Transform:
   m_GameObject: {fileID: 1374486480}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.018798, z: 0}
+  m_LocalPosition: {x: -0.05, y: -0.33, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -941,7 +941,7 @@ MonoBehaviour:
   movementSpeed: 7
   jumpForce: 15
   jumps: 2
-  rayCastDistance: 0.55
+  rayCastDistance: 1.1
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
@@ -1010,13 +1010,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 2.51, y: 2.29}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2, y: 2}
   m_EdgeRadius: 0
 --- !u!114 &1374486486
 MonoBehaviour:
@@ -1033,7 +1033,7 @@ MonoBehaviour:
   _heartPrefab: {fileID: 6154281113711219931, guid: d09e8033c3e4f3a4082ad3aaa4799fd9, type: 3}
   _heartContainer: {fileID: 1653288573}
   maxHealth: 3
-  rayCastDistance: 0.55
+  rayCastDistance: 1.1
   EnemyLayer:
     serializedVersion: 2
     m_Bits: 128

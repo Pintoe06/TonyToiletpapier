@@ -58,6 +58,22 @@ public class PlayerMovement : MonoBehaviour
     private void Walk()
     {
         rigidBody.linearVelocityX = moveX * movementSpeed;
+        FlipSpriteHorizontally();
+    }
+
+    private void FlipSpriteHorizontally()
+    {
+        switch (moveX) 
+        {
+            case < 0:
+                GetComponent<SpriteRenderer>().flipX = false;
+                break;
+            case > 0:
+                GetComponent<SpriteRenderer>().flipX = true;
+                break;
+            default:
+                break;
+        }
     }
 
     private void Jump()
