@@ -12,9 +12,9 @@ Donderdag: Online Les varierend van 12:00 ~ 14:20, de online les bijwonen, daarn
 Vrijdag: Les van 12:50-16:20 volle tijd eraan zitten, daarna weekend, tenzij anders nodig.
 
 ##### In totaal zijn er 6 sprints:
-
-- Sprint 1, duurt 3 weken en loopt van 3 februari t/m 21 februari 2025 (week 1 t/m 3).
-- Sprint 2, duurt 3 weken en loopt van 24 februari t/m 14 maart 2025 (week 4 t/m 6).
+ 
+- ✅ Sprint 1, duurt 3 weken en loopt van 3 februari t/m 21 februari 2025 (week 1 t/m 3).
+- ✅ Sprint 2, duurt 3 weken en loopt van 24 februari t/m 14 maart 2025 (week 4 t/m 6).
 - Sprint 3, duurt 3 weken en loopt van 17 maart t/m 4 april 2025 (week 7 t/m 9).
 - Sprint 4, duurt 3 weken en loopt van 7 april t/m 25 april 2025 (week 10 t/m 12)  
 - Sprint 5, duurt 3 weken en loopt van 28 april t/m 16 mei 2025 (week 13 t/m 15)  

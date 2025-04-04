@@ -2,11 +2,10 @@ using System.Runtime.CompilerServices;
 using NUnit.Framework;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
-
 {
-
     [SerializeField] private GameObject _heartPrefab;
     [SerializeField] private Transform _heartContainer;
     [SerializeField] public int maxHealth;
@@ -17,7 +16,6 @@ public class PlayerHealth : MonoBehaviour
     public int currentHealth;
     private int currentHearts = 0;
     private bool NoDamage = true;
-
 
     private List<GameObject> _hearts = new List<GameObject>();
 
@@ -33,13 +31,10 @@ public class PlayerHealth : MonoBehaviour
         Debug.DrawRay(transform.position, transform.right * rayCastDistance, Color.red, 999999999);
         isHit = Physics2D.Raycast(transform.position, -transform.right, rayCastDistance, EnemyLayer) ||
         Physics2D.Raycast(transform.position, transform.right, rayCastDistance, EnemyLayer);
-        ;
 
         UpdateHearts();
         TakeDamage();
         Debug.Log(isHit);
-
-
     }
 
     private void UpdateHearts()
@@ -56,16 +51,9 @@ public class PlayerHealth : MonoBehaviour
             Destroy(_hearts[currentHearts]);
             _hearts.RemoveAt(currentHearts);
         }
-
-
-
     }
-   
 
-
-
-
-public void TakeDamage()
+    public void TakeDamage()
     {
         if (isHit && NoDamage)
         {
@@ -80,14 +68,9 @@ public void TakeDamage()
 
         if (currentHealth < 1)
         {
-            UnityEditor.EditorApplication.isPlaying = false;
-
+            SceneManager.LoadScene("SampleScene");
         }
-
-
-
     }
-
 }
 
 
