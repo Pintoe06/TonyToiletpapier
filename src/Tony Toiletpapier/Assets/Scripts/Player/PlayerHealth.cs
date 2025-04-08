@@ -6,6 +6,8 @@ using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
 {
+    CheckPoint CheckPoint;
+
     [SerializeField] private GameObject _heartPrefab;
     [SerializeField] private Transform _heartContainer;
     [SerializeField] public int maxHealth;
@@ -21,6 +23,7 @@ public class PlayerHealth : MonoBehaviour
 
     void Start()
     {
+        CheckPoint = FindAnyObjectByType<CheckPoint>();
         currentHealth = maxHealth;
         UpdateHearts();
     }
@@ -35,6 +38,8 @@ public class PlayerHealth : MonoBehaviour
         UpdateHearts();
         TakeDamage();
         Debug.Log(isHit);
+
+
     }
 
     private void UpdateHearts()
@@ -69,6 +74,7 @@ public class PlayerHealth : MonoBehaviour
         if (currentHealth < 1)
         {
             SceneManager.LoadScene("SampleScene");
+            CheckPoint.respawnOnPoint();
         }
     }
 }
