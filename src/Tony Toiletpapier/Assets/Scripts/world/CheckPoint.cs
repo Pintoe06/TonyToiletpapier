@@ -4,8 +4,8 @@ using UnityEngine.SceneManagement;
 public class CheckPoint : MonoBehaviour
 {
     private static Vector2 pointPosition;
-    private static bool pointActive;
-    private static CheckPoint instance;
+    public static bool pointActive;
+    public static CheckPoint instance;
 
     private void Awake()
     {
@@ -34,7 +34,7 @@ public class CheckPoint : MonoBehaviour
 
     public void respawnOnPoint()
     {
-        if (pointActive)
+        if (pointActive && instance != null)
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }

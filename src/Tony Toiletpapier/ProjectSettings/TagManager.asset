@@ -7,6 +7,7 @@ TagManager:
   - Coin
   - CoinCounter
   - Checkpoint
+  - Void
   layers:
   - Default
   - TransparentFX

@@ -37,7 +37,6 @@ public class PlayerHealth : MonoBehaviour
 
         UpdateHearts();
         TakeDamage();
-        Debug.Log(isHit);
 
 
     }
@@ -73,9 +72,17 @@ public class PlayerHealth : MonoBehaviour
 
         if (currentHealth < 1)
         {
-            SceneManager.LoadScene("SampleScene");
+            Death();
+        }
+    }
+    public void Death()
+    {
+        SceneManager.LoadScene("SampleScene");
+        if (CheckPoint != null)
+        {
             CheckPoint.respawnOnPoint();
         }
+        
     }
 }
 
