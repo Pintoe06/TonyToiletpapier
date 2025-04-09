@@ -119,6 +119,7 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+<<<<<<< HEAD
 --- !u!1001 &98150415
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -510,6 +511,9 @@ PrefabInstance:
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6762950ad2b079b48b9bdb7c53e553c2, type: 3}
 --- !u!1 &474106460
+=======
+--- !u!1 &166893440 stripped
+>>>>>>> 788d97d32a211565e367e45401881294917fa769
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -40590,8 +40594,8 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 1
   m_SleepingMode: 1
-  m_CollisionDetection: 1
-  m_Constraints: 4
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!61 &1374486485
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -62246,6 +62250,5 @@ SceneRoots:
   - {fileID: 617916813}
   - {fileID: 304121883}
   - {fileID: 1653288573}
-  - {fileID: 98150415}
-  - {fileID: 449766928}
-  - {fileID: 913583371}
+  - {fileID: 794628990758436783}
+  - {fileID: 969310110}

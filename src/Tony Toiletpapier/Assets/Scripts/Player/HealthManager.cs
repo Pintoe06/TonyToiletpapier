@@ -16,7 +16,7 @@ public class HealthManager : MonoBehaviour
     {
         playerHealth = pickUpSystem.colliderObject.GetComponent<PlayerHealth>();
 
-        if (playerHealth.currentHealth < 3)
+        if (playerHealth.currentHealth < playerHealth.maxHealth)
         {
             playerHealth.currentHealth++;
         }
