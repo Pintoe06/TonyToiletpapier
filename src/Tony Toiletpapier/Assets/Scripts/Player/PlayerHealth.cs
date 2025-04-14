@@ -1,5 +1,3 @@
-using System.Runtime.CompilerServices;
-using NUnit.Framework;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -8,16 +6,15 @@ public class PlayerHealth : MonoBehaviour
 {
     [SerializeField] private GameObject _heartPrefab;
     [SerializeField] private Transform _heartContainer;
-    [SerializeField] public int maxHealth;
-    [SerializeField] private float rayCastDistance;
-    [SerializeField] private LayerMask EnemyLayer;
-    private bool isHit;
+    [SerializeField] public int maxHealth = 3;
 
-    public int currentHealth;
+    public int currentHealth { get; private set; } 
     private int currentHearts = 0;
-    private bool NoDamage = true;
-
     private List<GameObject> _hearts = new List<GameObject>();
+
+    [SerializeField] private float invincibilityTime = 1f;
+    private float invincibilityTimer = 0f;
+    private bool isInvincible = false;
 
     void Start()
     {
@@ -27,14 +24,36 @@ public class PlayerHealth : MonoBehaviour
 
     void Update()
     {
-        Debug.DrawRay(transform.position, -transform.right * rayCastDistance, Color.red, 99999999);
-        Debug.DrawRay(transform.position, transform.right * rayCastDistance, Color.red, 999999999);
-        isHit = Physics2D.Raycast(transform.position, -transform.right, rayCastDistance, EnemyLayer) ||
-        Physics2D.Raycast(transform.position, transform.right, rayCastDistance, EnemyLayer);
+        if (isInvincible)
+        {
+            invincibilityTimer -= Time.deltaTime;
+            if (invincibilityTimer <= 0)
+            {
+                isInvincible = false;
+            }
+        }
+    }
 
+    public void TakeDamage(int damageAmount = 1)
+    {
+        if (isInvincible) return;
+
+        currentHealth -= damageAmount;
         UpdateHearts();
-        TakeDamage();
-        Debug.Log(isHit);
+
+        isInvincible = true;
+        invincibilityTimer = invincibilityTime;
+
+        Animator animator = GetComponent<Animator>();
+        if (animator != null)
+        {
+            animator.SetTrigger("Hurt");
+        }
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
     }
 
     private void UpdateHearts()
@@ -53,24 +72,20 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    public void TakeDamage()
+    private void Die()
     {
-        if (isHit && NoDamage)
+        Animator animator = GetComponent<Animator>();
+        if (animator != null)
         {
-            currentHealth--;
-            NoDamage = false;
+            animator.SetTrigger("Die");
         }
 
-        if (!isHit)
-        {
-            NoDamage = true;
-        }
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
 
-        if (currentHealth < 1)
-        {
-            SceneManager.LoadScene("SampleScene");
-        }
+    public void RestoreHealth(int amount)
+    {
+        currentHealth = Mathf.Min(currentHealth + amount, maxHealth);
+        UpdateHearts();
     }
 }
-
-

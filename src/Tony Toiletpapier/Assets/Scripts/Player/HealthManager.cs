@@ -1,24 +1,70 @@
 using UnityEngine;
 
-public class HealthManager : MonoBehaviour
+public class HealthCollectable : MonoBehaviour
 {
-    private PlayerHealth playerHealth;
-    private PickUpSystem pickUpSystem;
+    [SerializeField] private int healthValue = 1;
+    [SerializeField] private float respawnTime = 5f; // Set to 0 if you don't want hearts to respawn
 
-    void Awake()
+    private bool isCollected = false;
+    private SpriteRenderer spriteRenderer;
+    private BoxCollider2D boxCollider;
+    private float respawnTimer = 0f;
+
+    private void Awake()
     {
-        pickUpSystem = GetComponent<PickUpSystem>();
-
-        pickUpSystem.pickUpEvent += AddHealth;
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        boxCollider = GetComponent<BoxCollider2D>();
     }
 
-    private void AddHealth()
+    private void Update()
     {
-        playerHealth = pickUpSystem.colliderObject.GetComponent<PlayerHealth>();
-
-        if (playerHealth.currentHealth < 3)
+        // If heart is collected and respawn is enabled
+        if (isCollected && respawnTime > 0)
         {
-            playerHealth.currentHealth++;
+            respawnTimer += Time.deltaTime;
+            if (respawnTimer >= respawnTime)
+            {
+                Respawn();
+            }
         }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (isCollected) return;
+
+        if (collision.CompareTag("Player"))
+        {
+            PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
+
+            // Only collect if player isn't at max health
+            if (playerHealth != null && playerHealth.currentHealth < playerHealth.maxHealth)
+            {
+                Collect(playerHealth);
+            }
+        }
+    }
+
+    private void Collect(PlayerHealth playerHealth)
+    {
+        isCollected = true;
+
+        // Hide the heart
+        spriteRenderer.enabled = false;
+        boxCollider.enabled = false;
+
+        // Restore player health
+        playerHealth.RestoreHealth(healthValue);
+
+        // Start respawn timer
+        respawnTimer = 0f;
+    }
+
+    private void Respawn()
+    {
+        isCollected = false;
+        spriteRenderer.enabled = true;
+        boxCollider.enabled = true;
+        respawnTimer = 0f;
     }
 }
