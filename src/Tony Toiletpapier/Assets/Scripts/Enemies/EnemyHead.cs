@@ -11,7 +11,6 @@ public class EnemyHead : MonoBehaviour
         {
             // Bereken de richting van de botsing
             Vector2 hitDirection = collision.contacts[0].normal;
-
             // Als de speler van boven komt (y-as)
             if (hitDirection.y < -0.5f)
             {
@@ -19,11 +18,15 @@ public class EnemyHead : MonoBehaviour
                 Rigidbody2D playerRb = collision.gameObject.GetComponent<Rigidbody2D>();
                 if (playerRb != null)
                 {
-                    playerRb.velocity = new Vector2(playerRb.velocity.x, bounceForce);
+                    playerRb.linearVelocity = new Vector2(playerRb.linearVelocity.x, bounceForce);
                 }
 
-                // Vernietig de vijand
-                Destroy(enemyObject);
+                // Gebruik de TakeDamage methode in plaats van direct vernietigen
+                Enemy enemy = enemyObject.GetComponent<Enemy>();
+                if (enemy != null)
+                {
+                    enemy.TakeDamage(1);
+                }
             }
         }
     }

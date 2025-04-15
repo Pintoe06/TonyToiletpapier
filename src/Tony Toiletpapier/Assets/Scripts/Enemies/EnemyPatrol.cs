@@ -3,26 +3,26 @@ using UnityEngine.EventSystems;
 
 public class EnemyPatrol : MonoBehaviour
 {
-    [Header ("Patrol Points")] 
+    [Header("Patrol Points")]
     [SerializeField] private Transform leftEdge;
     [SerializeField] private Transform righttEdge;
 
     [Header("Enemy")]
     [SerializeField] private Transform enemy;
 
-
     [Header("Movement parameters")]
     [SerializeField] private float speed;
+    [SerializeField] private bool faceRightByDefault = true; // Add this parameter
     private Vector3 initscale;
     private bool movingLeft;
 
-    [Header("Enemy Idler")]
-    [SerializeField]private float idleDuration;
+    [Header("Enemy Idle")]
+    [SerializeField] private float idleDuration;
     private float idleTimer;
-
+    private bool isIdle = false;
 
     [Header("Enemy animator")]
-    [SerializeField]private Animator anim;
+    [SerializeField] private Animator anim;
 
     private void Awake()
     {
@@ -32,42 +32,66 @@ public class EnemyPatrol : MonoBehaviour
     private void OnDisable()
     {
         anim.SetBool("moving", false);
-
     }
+
     private void Update()
     {
+        if (isIdle)
+        {
+            HandleIdleState();
+            return;
+        }
+
         if (movingLeft)
         {
             if (enemy.position.x >= leftEdge.position.x)
                 MoveInDirection(-1);
             else
-            {
-                DirectionChange();
-            }
+                StartIdleState();
         }
         else
         {
             if (enemy.position.x <= righttEdge.position.x)
-            MoveInDirection(1);
+                MoveInDirection(1);
             else
-            {
-                DirectionChange();
-            }
+                StartIdleState();
         }
     }
-    private void DirectionChange()
+
+    private void StartIdleState()
     {
-        idleTimer = Time.deltaTime; 
+        isIdle = true;
+        idleTimer = 0;
         anim.SetBool("moving", false);
-        if (idleTimer > idleDuration)
-            movingLeft = !movingLeft;
     }
+
+    private void HandleIdleState()
+    {
+        idleTimer += Time.deltaTime;
+
+        if (idleTimer >= idleDuration)
+        {
+            isIdle = false;
+            movingLeft = !movingLeft;
+        }
+    }
+
     private void MoveInDirection(int _direction)
     {
-        idleTimer = 0;
         anim.SetBool("moving", true);
-    enemy.localScale = new Vector3(Mathf.Abs (initscale.x) * _direction,
-    initscale.y, initscale.z);
-        enemy.position = new Vector3(enemy.position.x + Time.deltaTime * _direction * speed, enemy.position.y, enemy.position.z); 
+
+        // Make sure scale matches the direction
+        // If faceRightByDefault is true, then positive direction means positive scale
+        // If faceRightByDefault is false, then positive direction means negative scale
+        float scaleX = faceRightByDefault ?
+            Mathf.Abs(initscale.x) * _direction :
+            Mathf.Abs(initscale.x) * -_direction;
+
+        enemy.localScale = new Vector3(scaleX, initscale.y, initscale.z);
+
+        // Move the enemy
+        enemy.position = new Vector3(enemy.position.x + Time.deltaTime * _direction * speed,
+                                    enemy.position.y,
+                                    enemy.position.z);
     }
 }
