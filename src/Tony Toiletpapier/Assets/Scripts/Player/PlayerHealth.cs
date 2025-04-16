@@ -10,7 +10,7 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private Transform _heartContainer;
     [SerializeField] public int maxHealth = 3;
 
-    public int currentHealth { get; private set; } 
+    public int currentHealth { get; private set; }
     private int currentHearts = 0;
     private List<GameObject> _hearts = new List<GameObject>();
 
@@ -92,8 +92,18 @@ public class PlayerHealth : MonoBehaviour
         {
             CheckPoint.respawnOnPoint();
         }
-        
+
         currentHealth = Mathf.Min(currentHealth + amount, maxHealth);
         UpdateHearts();
+    }
+
+    public void Death()
+    {
+        SceneManager.LoadScene("SampleScene");
+        if (CheckPoint != null)
+        {
+            CheckPoint.respawnOnPoint();
+        }
+
     }
 }
