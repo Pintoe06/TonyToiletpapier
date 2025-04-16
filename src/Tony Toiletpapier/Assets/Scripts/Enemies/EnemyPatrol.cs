@@ -26,16 +26,25 @@ public class EnemyPatrol : MonoBehaviour
 
     private void Awake()
     {
-        initscale = enemy.localScale;
+        if (enemy != null)
+        {
+            initscale = enemy.localScale;
+        }
     }
 
     private void OnDisable()
     {
-        anim.SetBool("moving", false);
+        if (anim != null)
+        {
+            anim.SetBool("moving", false);
+        }
     }
 
     private void Update()
     {
+        if (enemy == null || leftEdge == null || righttEdge == null)
+            return;
+
         if (isIdle)
         {
             HandleIdleState();
@@ -62,13 +71,16 @@ public class EnemyPatrol : MonoBehaviour
     {
         isIdle = true;
         idleTimer = 0;
-        anim.SetBool("moving", false);
+
+        if (anim != null)
+        {
+            anim.SetBool("moving", false);
+        }
     }
 
     private void HandleIdleState()
     {
         idleTimer += Time.deltaTime;
-
         if (idleTimer >= idleDuration)
         {
             isIdle = false;
@@ -78,11 +90,15 @@ public class EnemyPatrol : MonoBehaviour
 
     private void MoveInDirection(int _direction)
     {
-        anim.SetBool("moving", true);
+        if (enemy == null)
+            return;
+
+        if (anim != null)
+        {
+            anim.SetBool("moving", true);
+        }
 
         // Make sure scale matches the direction
-        // If faceRightByDefault is true, then positive direction means positive scale
-        // If faceRightByDefault is false, then positive direction means negative scale
         float scaleX = faceRightByDefault ?
             Mathf.Abs(initscale.x) * _direction :
             Mathf.Abs(initscale.x) * -_direction;
