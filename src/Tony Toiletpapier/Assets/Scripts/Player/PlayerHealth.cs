@@ -82,7 +82,7 @@ public class PlayerHealth : MonoBehaviour
         {
             CheckPoint.respawnOnPoint();
         }
-
+        
     }
 }
 
