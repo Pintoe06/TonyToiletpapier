@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
 {
+    CheckPoint CheckPoint;
+
     [SerializeField] private GameObject _heartPrefab;
     [SerializeField] private Transform _heartContainer;
     [SerializeField] public int maxHealth = 3;

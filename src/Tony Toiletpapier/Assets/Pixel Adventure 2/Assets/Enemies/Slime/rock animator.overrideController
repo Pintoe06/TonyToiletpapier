@@ -7,5 +7,9 @@ AnimatorOverrideController:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: rock animator
-  m_Controller: {fileID: 0}
-  m_Clips: []
+  m_Controller: {fileID: 9100000, guid: 1b3339c58ecc3904a85ac08235ab3779, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: cca31d41c49dc5a4884f06567e394d82, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: cca31d41c49dc5a4884f06567e394d82, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bb9ebe2f2e78c8e4aa8d5d977fc2ada4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 62fdcc0f5368b9841a501e7e441b83ed, type: 2}
