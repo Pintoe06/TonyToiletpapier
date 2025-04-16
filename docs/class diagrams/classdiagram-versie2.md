@@ -79,20 +79,19 @@ direction TB
 	    sprite: Sprite
     }
 
-Scene *-- Coin
-Scene *-- Heart
-Scene *-- Player
-Scene *-- Enemy
-Player *-- PlayerMovement
-Player *-- PlayerHealth
-Coin *-- CoinManager
-Coin *-- PickUpSystem
-Heart *-- PickUpSystem
-Heart *-- HealthManager
-Enemy *-- EnemyMovement
-Scene *-- Checkpoint
+    Scene <|-- Coin
+    Scene <|-- Heart
+    Scene <|-- Player
+    Scene <|-- Enemy
+    Player <|-- PlayerMovement
+    Player <|-- PlayerHealth
+    Coin <|-- CoinManager
+    Coin <|-- PickUpSystem
+    Heart <|-- PickUpSystem
+    Heart <|-- HealthManager
+    Enemy <|-- EnemyMovement
+    Scene <|-- Checkpoint
     PlayerHealth -- HealthManager
-
 ```
 
 ## Unity Datatypes
