@@ -8,7 +8,6 @@ public class Enemy : MonoBehaviour
     [SerializeField] private float colliderDistance;
     [SerializeField] private BoxCollider2D boxCollider;
     [SerializeField] private LayerMask playerLayer;
-    [SerializeField] private int damageAmount = 1;
     [SerializeField] private int health = 1; // Nieuwe variabele voor gezondheid
 
     private float cooldownTimer = Mathf.Infinity;
@@ -81,7 +80,7 @@ public class Enemy : MonoBehaviour
     {
         if (playerInsight() && playerHealth != null)
         {
-            playerHealth.TakeDamage(damageAmount);
+            playerHealth.TakeDamage();
         }
     }
 
@@ -92,7 +91,7 @@ public class Enemy : MonoBehaviour
             PlayerHealth player = collision.gameObject.GetComponent<PlayerHealth>();
             if (player != null)
             {
-                player.TakeDamage(damageAmount);
+                player.TakeDamage();
                 canDamage = false;
                 contactDamageTimer = 0f;
             }
