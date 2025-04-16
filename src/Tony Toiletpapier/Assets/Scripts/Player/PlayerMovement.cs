@@ -6,7 +6,6 @@ using UnityEngine.InputSystem.LowLevel;
 
 public class PlayerMovement : MonoBehaviour
 {
-
     private Rigidbody2D rigidBody;
 
     // Movement properties

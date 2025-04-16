@@ -6,8 +6,6 @@ TagManager:
   tags:
   - Coin
   - CoinCounter
-  - Checkpoint
-  - Void
   layers:
   - Default
   - TransparentFX
@@ -17,9 +15,9 @@ TagManager:
   - UI
   - Ground
   - Enemy
+  - Player
   - 
-  - player
-  - platforms
+  - 
   - 
   - 
   - 
@@ -42,20 +40,8 @@ TagManager:
   - 
   - 
   m_SortingLayers:
-  - name: background
-    uniqueID: 2065215793
-    locked: 0
-  - name: foreground
-    uniqueID: 2513350987
-    locked: 0
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: platforms
-    uniqueID: 3302017611
-    locked: 0
-  - name: player
-    uniqueID: 3872932323
     locked: 0
   m_RenderingLayers:
   - Default
