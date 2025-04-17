@@ -7,5 +7,5 @@ AnimatorOverrideController:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: EnemyLevel2
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 1b3339c58ecc3904a85ac08235ab3779, type: 2}
   m_Clips: []

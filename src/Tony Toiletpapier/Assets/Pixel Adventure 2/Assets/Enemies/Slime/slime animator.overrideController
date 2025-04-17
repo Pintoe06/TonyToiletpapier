@@ -8,4 +8,8 @@ AnimatorOverrideController:
   m_PrefabAsset: {fileID: 0}
   m_Name: slime animator
   m_Controller: {fileID: 9100000, guid: 1b3339c58ecc3904a85ac08235ab3779, type: 2}
-  m_Clips: []
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: bb9ebe2f2e78c8e4aa8d5d977fc2ada4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 62fdcc0f5368b9841a501e7e441b83ed, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5627afeb66f036c4ba6309399eb70477, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5627afeb66f036c4ba6309399eb70477, type: 2}
