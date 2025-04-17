@@ -13,7 +13,6 @@ public class Void : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Player"))
         {
-            PlayerHealth.Death();
         }
     }
 }

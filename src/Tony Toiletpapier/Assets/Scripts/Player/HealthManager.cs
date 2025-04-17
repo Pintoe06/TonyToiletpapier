@@ -3,7 +3,7 @@ using UnityEngine;
 public class HealthCollectable : MonoBehaviour
 {
     [SerializeField] private int healthValue = 1;
-    [SerializeField] private float respawnTime = 5f; // Set to 0 if you don't want hearts to respawn
+    [SerializeField] private float respawnTime = 5f; 
 
     private bool isCollected = false;
     private SpriteRenderer spriteRenderer;
@@ -18,7 +18,7 @@ public class HealthCollectable : MonoBehaviour
 
     private void Update()
     {
-        // If heart is collected and respawn is enabled
+      
         if (isCollected && respawnTime > 0)
         {
             respawnTimer += Time.deltaTime;
@@ -37,7 +37,6 @@ public class HealthCollectable : MonoBehaviour
         {
             PlayerHealth playerHealth = collision.GetComponent<PlayerHealth>();
 
-            // Only collect if player isn't at max health
             if (playerHealth != null && playerHealth.currentHealth < playerHealth.maxHealth)
             {
                 Collect(playerHealth);
@@ -49,14 +48,11 @@ public class HealthCollectable : MonoBehaviour
     {
         isCollected = true;
 
-        // Hide the heart
         spriteRenderer.enabled = false;
         boxCollider.enabled = false;
 
-        // Restore player health
         playerHealth.RestoreHealth(healthValue);
 
-        // Start respawn timer
         respawnTimer = 0f;
     }
 
