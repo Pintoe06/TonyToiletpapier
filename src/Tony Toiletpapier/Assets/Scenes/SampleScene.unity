@@ -49068,7 +49068,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.44, y: 0.3}
+    oldSize: {x: 0.38, y: 0.34}
     newSize: {x: 0.36, y: 0.3}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -105279,7 +105279,7 @@ Animator:
   m_GameObject: {fileID: 2008836375}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 22100000, guid: 9cf921b552b28524c854e1b5bb2209dc, type: 2}
+  m_Controller: {fileID: 22100000, guid: d757f00c4e5e6e047abf0ee2cea78a0a, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -105421,7 +105421,7 @@ Transform:
   m_GameObject: {fileID: 2008836375}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.52, y: -1.4, z: -0.057144664}
+  m_LocalPosition: {x: 0.52, y: -1.72, z: -0.057144664}
   m_LocalScale: {x: 4.5589323, y: 4.5589323, z: 4.5589323}
   m_ConstrainProportionsScale: 0
   m_Children:

@@ -3,33 +3,34 @@ using System.Collections;
 
 public class Enemy : MonoBehaviour
 {
-    [SerializeField] private float attackCooldown;
+    [SerializeField] private float attackCooldown; //Not used now but usefull for later 
     [SerializeField] private float range;
     [SerializeField] private float colliderDistance;
     [SerializeField] private BoxCollider2D boxCollider;
     [SerializeField] private LayerMask playerLayer;
-    [SerializeField] private int health = 1; // Nieuwe variabele voor gezondheid
+    [SerializeField] private int damageAmount = 1;
+    [SerializeField] private int health = 1;
 
     private float cooldownTimer = Mathf.Infinity;
     private Animator anim;
     private PlayerHealth playerHealth;
     private EnemyPatrol enemyPatrol;
-    private SpriteRenderer spriteRenderer; // Nieuwe variabele voor sprite renderer
-    private bool canDamage = true;
+    private SpriteRenderer spriteRenderer;
+    private bool canDamage = true;     // Controls possible contact damage cooldown
     private float contactDamageColdown = 1f;
     private float contactDamageTimer = 0f;
-    private bool isDead = false; // Nieuwe variabele om te controleren of de enemy dood is
+    private bool isDead = false;
 
     private void Awake()
     {
         anim = GetComponent<Animator>();
         enemyPatrol = GetComponent<EnemyPatrol>();
-        spriteRenderer = GetComponent<SpriteRenderer>(); // SpriteRenderer component ophalen
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     private void Update()
     {
-        if (isDead) return; // Doe niets als de enemy dood is
+        if (isDead) return;
 
         cooldownTimer += Time.deltaTime;
         if (playerInsight())
@@ -43,7 +44,8 @@ public class Enemy : MonoBehaviour
                 }
             }
         }
-        if (enemyPatrol != null)
+        if (enemyPatrol != null)         // Disable patrol when player is detected
+
         {
             enemyPatrol.enabled = !playerInsight();
         }
@@ -69,36 +71,36 @@ public class Enemy : MonoBehaviour
         return hit.collider != null;
     }
 
-    private void OnDrawGizmos()
+    private void OnDrawGizmos()         // Visualize detection range in editor
+
     {
         Gizmos.color = Color.red;
         Gizmos.DrawWireCube(boxCollider.bounds.center + transform.right * range * transform.localScale.x * colliderDistance,
         new Vector3(boxCollider.bounds.size.x * range, boxCollider.bounds.size.y, boxCollider.bounds.size.z));
     }
 
-    private void DamagePlayer()
+    private void DamagePlayer() //Not used now but usefull for later 
     {
         if (playerInsight() && playerHealth != null)
         {
-            playerHealth.TakeDamage();
+            playerHealth.TakeDamage(damageAmount);
         }
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnCollisionEnter2D(Collision2D collision) //Not used now but usefull for later 
     {
         if (collision.gameObject.CompareTag("Player") && canDamage)
         {
             PlayerHealth player = collision.gameObject.GetComponent<PlayerHealth>();
             if (player != null)
             {
-                player.TakeDamage();
+                player.TakeDamage(damageAmount);
                 canDamage = false;
                 contactDamageTimer = 0f;
             }
         }
     }
 
-    // Nieuwe methode om schade toe te passen op de enemy
     public void TakeDamage(int damage)
     {
         if (isDead) return;
@@ -111,7 +113,6 @@ public class Enemy : MonoBehaviour
         }
         else
         {
-            // Speel hurt animatie af als die bestaat
             if (anim != null)
             {
                 anim.SetTrigger("Hurt");
@@ -119,36 +120,31 @@ public class Enemy : MonoBehaviour
         }
     }
 
-    // Nieuwe methode voor wanneer de enemy sterft
-    private void Die()
+    private void Die()   // Handle enemy death state
+
     {
         isDead = true;
 
-        // Schakel scripts uit
         if (enemyPatrol != null)
             enemyPatrol.enabled = false;
 
-        // Schakel colliders uit om interactie te voorkomen
         if (boxCollider != null)
             boxCollider.enabled = false;
 
-        // Speel de "Die" animatie af
         if (anim != null)
         {
             anim.SetTrigger("Die");
         }
 
-        // Start het wit worden en vervagen effect
         StartCoroutine(FlashAndFade());
     }
 
-    // Nieuwe coroutine voor het wit worden en vervagen effect
-    private IEnumerator FlashAndFade()
+    private IEnumerator FlashAndFade()         // Flash white and fade out before destroying (might be useless)
+
     {
         spriteRenderer.color = Color.white;
         yield return new WaitForSeconds(0.1f);
 
-        // Fade out
         float fadeTime = 0.2f;
         float elapsedTime = 0f;
 

@@ -2,26 +2,27 @@ using UnityEngine;
 
 public class EnemyHead : MonoBehaviour
 {
-    [SerializeField] private float bounceForce = 10f;
-    [SerializeField] private GameObject enemyObject; // Het hele vijand object
+    [SerializeField] private float bounceForce = 10f; // How high player bounces after hitting head of enemy
+    [SerializeField] private GameObject enemyObject;
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            // Bereken de richting van de botsing
             Vector2 hitDirection = collision.contacts[0].normal;
-            // Als de speler van boven komt (y-as)
+            // Check if player is hitting from above
+
             if (hitDirection.y < -0.5f)
             {
-                // Bounce effect op de speler
+                // Make player bounce up while keeping horizontal momentum
                 Rigidbody2D playerRb = collision.gameObject.GetComponent<Rigidbody2D>();
                 if (playerRb != null)
                 {
                     playerRb.linearVelocity = new Vector2(playerRb.linearVelocity.x, bounceForce);
                 }
 
-                // Gebruik de TakeDamage methode in plaats van direct vernietigen
+                // Deal damage to the enemy
+
                 Enemy enemy = enemyObject.GetComponent<Enemy>();
                 if (enemy != null)
                 {
