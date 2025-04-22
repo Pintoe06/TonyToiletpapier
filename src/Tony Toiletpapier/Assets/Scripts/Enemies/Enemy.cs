@@ -83,7 +83,7 @@ public class Enemy : MonoBehaviour
     {
         if (playerInsight() && playerHealth != null)
         {
-            playerHealth.TakeDamage(damageAmount);
+            playerHealth.TakeDamage();
         }
     }
 
@@ -94,7 +94,7 @@ public class Enemy : MonoBehaviour
             PlayerHealth player = collision.gameObject.GetComponent<PlayerHealth>();
             if (player != null)
             {
-                player.TakeDamage(damageAmount);
+                player.TakeDamage();
                 canDamage = false;
                 contactDamageTimer = 0f;
             }
