@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-// Controls enemy back-and-forth patrol behavior with idle periods at endpoint
 public class EnemyPatrol : MonoBehaviour
 {
     [Header("Patrol Points")]
@@ -13,12 +12,12 @@ public class EnemyPatrol : MonoBehaviour
 
     [Header("Movement parameters")]
     [SerializeField] private float speed;
-    [SerializeField] private bool faceRightByDefault = true;
+    [SerializeField] private bool faceRightByDefault = true; // Add this parameter
     private Vector3 initscale;
     private bool movingLeft;
 
     [Header("Enemy Idle")]
-    [SerializeField] private float idleDuration; // How long enemy waits at each edge
+    [SerializeField] private float idleDuration;
     private float idleTimer;
     private bool isIdle = false;
 
@@ -27,7 +26,6 @@ public class EnemyPatrol : MonoBehaviour
 
     private void Awake()
     {
-        //Store the initial scale
         if (enemy != null)
         {
             initscale = enemy.localScale;
@@ -52,7 +50,7 @@ public class EnemyPatrol : MonoBehaviour
             HandleIdleState();
             return;
         }
-        // Handle movement logic based on current direction
+
         if (movingLeft)
         {
             if (enemy.position.x >= leftEdge.position.x)
@@ -70,8 +68,6 @@ public class EnemyPatrol : MonoBehaviour
     }
 
     private void StartIdleState()
-    // Begin idle state and stop movement animation
-
     {
         isIdle = true;
         idleTimer = 0;
@@ -84,8 +80,6 @@ public class EnemyPatrol : MonoBehaviour
 
     private void HandleIdleState()
     {
-        // Track idle time and change direction when complete
-
         idleTimer += Time.deltaTime;
         if (idleTimer >= idleDuration)
         {
@@ -104,13 +98,14 @@ public class EnemyPatrol : MonoBehaviour
             anim.SetBool("moving", true);
         }
 
+        // Make sure scale matches the direction
         float scaleX = faceRightByDefault ?
             Mathf.Abs(initscale.x) * _direction :
             Mathf.Abs(initscale.x) * -_direction;
 
         enemy.localScale = new Vector3(scaleX, initscale.y, initscale.z);
 
-        // Move enemy position
+        // Move the enemy
         enemy.position = new Vector3(enemy.position.x + Time.deltaTime * _direction * speed,
                                     enemy.position.y,
                                     enemy.position.z);

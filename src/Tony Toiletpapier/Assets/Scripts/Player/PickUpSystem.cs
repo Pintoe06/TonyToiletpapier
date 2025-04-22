@@ -38,7 +38,7 @@ public class PickUpSystem : MonoBehaviour
                 PlayerHealth playerHealth = obj.GetComponent<PlayerHealth>();
                 if (playerHealth != null && playerHealth.currentHealth < playerHealth.maxHealth)
                 {
-                    playerHealth.RestoreHealth(value);
+                    playerHealth.currentHealth++;
                     Debug.Log("Health opgepakt: +" + value);
                     Destroy(gameObject);
                 }
