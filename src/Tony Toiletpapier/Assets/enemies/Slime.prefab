@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4297652512392702701}
   - component: {fileID: 3488969739591319302}
   - component: {fileID: 3598846623518544702}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: hoofd
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -106,7 +106,7 @@ GameObject:
   - component: {fileID: 4499422465270317927}
   - component: {fileID: 3997443676565048797}
   - component: {fileID: 1750693921088719885}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Enemy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -282,7 +282,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8545483555768775081}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Slime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -315,7 +315,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5318304670274756098}
   - component: {fileID: 5099484894694057941}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EnemyPatrol (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -368,7 +368,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8508060624085155188}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: RightEdge
   m_TagString: Untagged
   m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
@@ -399,7 +399,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4503273969093006533}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: LeftEdge
   m_TagString: Untagged
   m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
