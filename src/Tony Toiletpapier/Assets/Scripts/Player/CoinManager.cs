@@ -8,11 +8,10 @@ public class CoinManager : MonoBehaviour
     private PickUpSystem pickUpSystem;
     void Awake()
     {
-        coinCounter = GetComponent<TMP_Text>();
         pickUpSystem = GetComponent<PickUpSystem>();
         coinCounter = GameObject.FindWithTag("CoinCounter").GetComponent<TMP_Text>();
 
-        pickUpSystem.pickUpEvent += AddCount;
+            pickUpSystem.pickUpEvent += AddCount;
     }
 
     public void AddCount()
