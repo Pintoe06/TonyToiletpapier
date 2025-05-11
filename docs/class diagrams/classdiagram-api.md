@@ -50,6 +50,7 @@ class QuestionAnswer {
 ' ========== CONTROLLERS ==========
 
 class PlayersController {
+    -PlayerService _playerService
     +GetPlayer(int id)
     +CreatePlayer(Player player)
     +UpdatePlayer(int id, Player player)
@@ -57,12 +58,14 @@ class PlayersController {
 }
 
 class ScoresController {
+    -ScoreService _scoreService
     +GetScore(int id)
     +CreateScore(Score score)
     +GetScoresForPlayer(int playerId)
 }
 
 class QuestionsController {
+    -QuestionService _questionService
     +GetQuestion(int id)
     +CreateQuestion(Question question)
     +GetAllQuestions()
@@ -120,9 +123,19 @@ GameDbContext --> Score
 GameDbContext --> Question
 GameDbContext --> Answer
 GameDbContext --> QuestionAnswer
+
+' BaseService uses GameDbContext
+BaseService --> GameDbContext 
+
 ' Relating QuestionAnswer with Answer and Question
 QuestionAnswer --> Answer
 QuestionAnswer --> Answer
 QuestionAnswer --> Question
+
+' Controllers using services
+PlayersController --> PlayerService
+ScoresController --> ScoreService 
+QuestionsController --> QuestionService 
+
 @enduml
 ```
