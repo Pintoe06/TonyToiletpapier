@@ -48073,8 +48073,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 273, y: 0}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 408, y: -10}
+  m_SizeDelta: {x: 465.0233, y: 190.355}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1040466065
 MonoBehaviour:
@@ -49861,8 +49861,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 22, y: 208}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 31, y: 299}
+  m_SizeDelta: {x: 951.5, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1617594858
 MonoBehaviour:
@@ -49949,7 +49949,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: -29.63086, z: 3.6413574, w: -109.80835}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -104351,8 +104351,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 273, y: 0}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -494.5468, y: -9.9993}
+  m_SizeDelta: {x: 484.196, y: 190.36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1925162510
 MonoBehaviour:
@@ -104597,7 +104597,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &2119014059
 MonoBehaviour:
   m_ObjectHideFlags: 0
