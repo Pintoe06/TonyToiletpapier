@@ -6,6 +6,7 @@ public class CheckPoint : MonoBehaviour
     private static Vector2 pointPosition;
     public static bool pointActive;
     public static CheckPoint instance;
+    public static bool GiveQuestion = false;
 
     private void Awake()
     {
@@ -27,7 +28,8 @@ public class CheckPoint : MonoBehaviour
     {
         if (obj.CompareTag("Player"))
         {
-            pointActive = true;
+            //pointActive = true;
+            GiveQuestion = true;
             pointPosition = transform.position;
         }
     }
