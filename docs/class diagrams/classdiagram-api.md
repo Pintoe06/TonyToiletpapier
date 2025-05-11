@@ -39,8 +39,12 @@ class Question {
 
 class Answer {
     +string AnswerText
-    +int PlayerId
+}
+
+class QuestionAnswer {
     +int QuestionId
+    +int CorrectAnswerId
+    +int IncorrectAnswerId
 }
 
 ' ========== CONTROLLERS ==========
@@ -90,6 +94,7 @@ class GameDbContext {
     +DbSet<Score> Scores
     +DbSet<Question> Questions
     +DbSet<Answer> Answers
+    +DbSet<QuestionAnswer> QuestionAnswers
 }
 
 ' ========== INHERITANCE ==========
@@ -107,5 +112,17 @@ PlayersController --|> BaseController
 ScoresController --|> BaseController
 QuestionsController --|> BaseController
 
+' ========== RELATIONSHIPS ==========
+
+' Association of DbSet in GameDbContext
+GameDbContext --> Player 
+GameDbContext --> Score
+GameDbContext --> Question
+GameDbContext --> Answer
+GameDbContext --> QuestionAnswer
+' Relating QuestionAnswer with Answer and Question
+QuestionAnswer --> Answer
+QuestionAnswer --> Answer
+QuestionAnswer --> Question
 @enduml
 ```
