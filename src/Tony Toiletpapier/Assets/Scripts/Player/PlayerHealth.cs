@@ -36,6 +36,7 @@ public class PlayerHealth : MonoBehaviour
                 isInvincible = false;
             }
         }
+        UpdateHearts();
     }
     public void TakeTrapDamage()
     {
