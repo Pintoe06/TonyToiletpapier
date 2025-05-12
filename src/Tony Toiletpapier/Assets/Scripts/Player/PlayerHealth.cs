@@ -1,45 +1,33 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-
 public class PlayerHealth : MonoBehaviour
 {
     CheckPoint CheckPoint;
-
     [SerializeField] private GameObject _heartPrefab;
     [SerializeField] private Transform _heartContainer;
     [SerializeField] public int maxHealth;
     [SerializeField] private float rayCastDistance;
     [SerializeField] private LayerMask EnemyLayer;
     private bool isHit;
-
     public int currentHealth;
     private int currentHearts = 0;
-    private bool NoDamage = true;
-
     private List<GameObject> _hearts = new List<GameObject>();
-
-    [SerializeField] private float invincibilityTime = 1f;
+    [SerializeField] private float invincibilityTime = 1.1f;
     private float invincibilityTimer = 0f;
     private bool isInvincible = false;
-
     void Start()
     {
         CheckPoint = FindAnyObjectByType<CheckPoint>();
         currentHealth = maxHealth;
         UpdateHearts();
     }
-
     void Update()
     {
-        Debug.DrawRay(transform.position, -transform.right * rayCastDistance, Color.red, 99999999);
-        Debug.DrawRay(transform.position, transform.right * rayCastDistance, Color.red, 999999999);
+        Debug.DrawRay(transform.position, -transform.right * rayCastDistance, Color.red);
+        Debug.DrawRay(transform.position, transform.right * rayCastDistance, Color.red);
         isHit = Physics2D.Raycast(transform.position, -transform.right, rayCastDistance, EnemyLayer) ||
-        Physics2D.Raycast(transform.position, transform.right, rayCastDistance, EnemyLayer);
-
-        UpdateHearts();
-        TakeDamage();
-
+                Physics2D.Raycast(transform.position, transform.right, rayCastDistance, EnemyLayer);
         if (isInvincible)
         {
             invincibilityTimer -= Time.deltaTime;
@@ -49,46 +37,59 @@ public class PlayerHealth : MonoBehaviour
             }
         }
     }
-
-    private void UpdateHearts()
+    public void TakeTrapDamage()
     {
-        while (currentHearts < currentHealth && currentHearts < maxHealth)
-        {
-            _hearts.Add(Instantiate(_heartPrefab, _heartContainer));
-            currentHearts++;
-        }
-
-        while (currentHearts > currentHealth)
-        {
-            currentHearts--;
-            Destroy(_hearts[currentHearts]);
-            _hearts.RemoveAt(currentHearts);
-        }
+        TakeDamage();
     }
-
     public void TakeDamage()
     {
-        if (isHit && NoDamage)
+        if (!isInvincible)
         {
             currentHealth--;
-            NoDamage = false;
-
+            isInvincible = true;
+            invincibilityTimer = invincibilityTime;
             Animator animator = GetComponent<Animator>();
             if (animator != null)
             {
                 animator.SetTrigger("Hurt");
             }
+            UpdateHearts();
+            if (currentHealth < 1)
+            {
+                Death();
+            }
+        }
+    }
+    private void UpdateHearts()
+    {
+        // Debug log om te zien wat er gebeurt
+        Debug.Log($"UpdateHearts called. CurrentHealth: {currentHealth}, CurrentHearts: {currentHearts}, MaxHealth: {maxHealth}");
 
+        // Verwijder overtollige hartjes
+        while (currentHearts > currentHealth)
+        {
+            currentHearts--;
+            if (currentHearts >= 0 && currentHearts < _hearts.Count)
+            {
+                Destroy(_hearts[currentHearts]);
+                _hearts.RemoveAt(currentHearts);
+            }
         }
 
-        if (!isHit)
+        // Voeg nieuwe hartjes toe
+        while (currentHearts < currentHealth && currentHearts < maxHealth)
         {
-            NoDamage = true;
-        }
-
-        if (currentHealth < 1)
-        {
-            Death();
+            if (_heartPrefab != null && _heartContainer != null)
+            {
+                GameObject newHeart = Instantiate(_heartPrefab, _heartContainer);
+                _hearts.Add(newHeart);
+                currentHearts++;
+            }
+            else
+            {
+                Debug.LogError("Heart prefab or container is not set!");
+                break;
+            }
         }
     }
     public void Death()
@@ -98,7 +99,6 @@ public class PlayerHealth : MonoBehaviour
         {
             CheckPoint.respawnOnPoint();
         }
-
         Animator animator = GetComponent<Animator>();
         if (animator != null)
         {
