@@ -3,6 +3,8 @@ using UnityEngine.SceneManagement;
 
 public class CheckPoint : MonoBehaviour
 {
+    private Animator animator;
+
     private static Vector2 pointPosition;
     public static bool pointActive;
     public static CheckPoint instance;
@@ -22,13 +24,19 @@ public class CheckPoint : MonoBehaviour
         }
 
         SceneManager.sceneLoaded += OnSceneLoaded;
+
+        animator = GetComponent<Animator>();
+    }
+
+    private void Update()
+    {
+        animator.SetBool("active", pointActive);
     }
 
     private void OnTriggerEnter2D(Collider2D obj)
     {
         if (obj.CompareTag("Player"))
         {
-            //pointActive = true;
             GiveQuestion = true;
             pointPosition = transform.position;
         }

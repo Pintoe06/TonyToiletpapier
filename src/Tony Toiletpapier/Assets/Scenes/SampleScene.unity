@@ -202,19 +202,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalScale.x
-      value: 4.182485
+      value: 7.4678273
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalScale.y
-      value: 4.6921973
+      value: 8.14847
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 266.93
+      value: 266.72
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.1
+      value: 0.24
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalPosition.z
@@ -247,6 +247,22 @@ PrefabInstance:
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138049953050572278, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
+      propertyPath: m_Size.x
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138049953050572278, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
+      propertyPath: m_Size.y
+      value: 0.52
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138049953050572278, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.086
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138049953050572278, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.09
       objectReference: {fileID: 0}
     - target: {fileID: 4521241086657959444, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_Name
@@ -104597,7 +104613,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &2119014059
 MonoBehaviour:
   m_ObjectHideFlags: 0
