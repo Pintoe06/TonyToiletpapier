@@ -24,7 +24,6 @@ abstract class BaseController {
 class Player {
     +int Id
     +string Name
-    +string Email
     +DateTime CreatedAt
 }
 
