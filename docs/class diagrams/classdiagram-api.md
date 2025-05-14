@@ -22,29 +22,37 @@ abstract class BaseController {
 ' ========== ENTITY CLASSES ==========
 
 class Player {
+    +int Id
     +string Name
-    +string Email
+    +DateTime CreatedAt
 }
 
 class Score {
+    +int Id
     +int Value
     +DateTime TimeOfPlay
-    +int PlayerId
+    +int PlayerId  ' Foreign Key for Player
+    +DateTime CreatedAt
 }
 
 class Question {
+    +int Id
     +string Text
     +string CorrectAnswer
+    +DateTime CreatedAt
 }
 
 class Answer {
+    +int Id
     +string AnswerText
+    +DateTime CreatedAt
 }
 
 class QuestionAnswer {
-    +int QuestionId
-    +int CorrectAnswerId
-    +int IncorrectAnswerId
+    +int QuestionId  ' Foreign Key for Question
+    +int CorrectAnswerId  ' Foreign Key for Answer (Correct)
+    +int IncorrectAnswerId  ' Foreign Key for Answer (Incorrect)
+    +DateTime CreatedAt
 }
 
 ' ========== CONTROLLERS ==========
