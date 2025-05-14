@@ -1,6 +1,5 @@
 ```plantuml
 @startuml
-' Hide icons and simplify layout
 skinparam classAttributeIconSize 0
 skinparam linetype ortho
 
@@ -31,7 +30,7 @@ class Score {
     +int Id
     +int Value
     +DateTime TimeOfPlay
-    +int PlayerId  ' Foreign Key for Player
+    +int PlayerId
     +DateTime CreatedAt
 }
 
@@ -49,10 +48,27 @@ class Answer {
 }
 
 class QuestionAnswer {
-    +int QuestionId  ' Foreign Key for Question
-    +int CorrectAnswerId  ' Foreign Key for Answer (Correct)
-    +int IncorrectAnswerId  ' Foreign Key for Answer (Incorrect)
+    +int QuestionId
+    +int CorrectAnswerId
+    +int IncorrectAnswerId
     +DateTime CreatedAt
+}
+
+' ========== DTO CLASSES ==========
+
+class PlayerDto {
+    +string Name
+}
+
+class ScoreDto {
+    +int Value
+    +int PlayerId
+}
+
+class QuestionAnswerDto {
+    +string Text
+    +string CorrectAnswer
+    +string IncorrectAnswer
 }
 
 ' ========== CONTROLLERS ==========
@@ -60,44 +76,44 @@ class QuestionAnswer {
 class PlayersController {
     -PlayerService _playerService
     +GetPlayer(int id)
-    +CreatePlayer(Player player)
-    +UpdatePlayer(int id, Player player)
+    +CreatePlayer(PlayerDto dto)
+    +UpdatePlayer(int id, PlayerDto dto)
     +DeletePlayer(int id)
 }
 
 class ScoresController {
     -ScoreService _scoreService
     +GetScore(int id)
-    +CreateScore(Score score)
+    +CreateScore(ScoreDto dto)
     +GetScoresForPlayer(int playerId)
 }
 
 class QuestionsController {
     -QuestionService _questionService
-    +GetQuestion(int id)
-    +CreateQuestion(Question question)
-    +GetAllQuestions()
+    +GetQuestionAnswer(int id)
+    +CreateQuestionAnswer(QuestionAnswerDto dto)
+    +GetAllQuestionAnswers()
 }
 
 ' ========== SERVICES ==========
 
 class PlayerService {
     +GetPlayerById(int id)
-    +CreatePlayer(Player player)
-    +UpdatePlayer(int id, Player player)
+    +CreatePlayer(PlayerDto dto)
+    +UpdatePlayer(int id, PlayerDto dto)
     +DeletePlayer(int id)
 }
 
 class ScoreService {
     +GetScoreById(int id)
-    +CreateScore(Score score)
+    +CreateScore(ScoreDto dto)
     +GetScoresForPlayer(int playerId)
 }
 
 class QuestionService {
-    +GetQuestionById(int id)
-    +CreateQuestion(Question question)
-    +GetAllQuestions()
+    +GetQuestionAnswerById(int id)
+    +CreateQuestionAnswers(QuestionAnswerDto dto)
+    +GetAllQuestionAnswers()
 }
 
 class GameDbContext {
@@ -125,25 +141,34 @@ QuestionsController --|> BaseController
 
 ' ========== RELATIONSHIPS ==========
 
-' Association of DbSet in GameDbContext
 GameDbContext --> Player 
 GameDbContext --> Score
 GameDbContext --> Question
 GameDbContext --> Answer
 GameDbContext --> QuestionAnswer
 
-' BaseService uses GameDbContext
 BaseService --> GameDbContext 
 
-' Relating QuestionAnswer with Answer and Question
 QuestionAnswer --> Answer
 QuestionAnswer --> Answer
 QuestionAnswer --> Question
 
-' Controllers using services
 PlayersController --> PlayerService
 ScoresController --> ScoreService 
 QuestionsController --> QuestionService 
 
+' DTO relationships
+PlayersController --> PlayerDto
+ScoresController --> ScoreDto
+QuestionsController --> QuestionAnswerDto
+
+PlayerService --> PlayerDto
+ScoreService --> ScoreDto
+QuestionService --> QuestionAnswerDto
+
+QuestionAnswerDto --> Question
+QuestionAnswerDto --> Answer
+QuestionService --> QuestionAnswer
+QuestionService --> Answer
 @enduml
 ```
