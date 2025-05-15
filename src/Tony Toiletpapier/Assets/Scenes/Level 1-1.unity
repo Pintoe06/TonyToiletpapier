@@ -202,11 +202,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalScale.x
-      value: 7.4678273
+      value: 7.5
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalScale.y
-      value: 8.14847
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 724077276358677532, guid: 50676373e435c544dbef961a8fc9ed56, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1346,7 +1346,7 @@ Transform:
   m_GameObject: {fileID: 474106460}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 29.699997, y: 0, z: 0}
+  m_LocalPosition: {x: 30.1, y: 3.7, z: 0}
   m_LocalScale: {x: 1.5, y: 1.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -47882,7 +47882,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2244488018242131156, guid: aeb5e72c78a40344995e90ef2e3af112, type: 3}
       propertyPath: m_LocalScale.x
-      value: 722.2248
+      value: 800
       objectReference: {fileID: 0}
     - target: {fileID: 2244488018242131156, guid: aeb5e72c78a40344995e90ef2e3af112, type: 3}
       propertyPath: m_LocalScale.y
@@ -47890,11 +47890,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2244488018242131156, guid: aeb5e72c78a40344995e90ef2e3af112, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 339.3586
+      value: 329.5
       objectReference: {fileID: 0}
     - target: {fileID: 2244488018242131156, guid: aeb5e72c78a40344995e90ef2e3af112, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -25.1
+      value: -24.8
       objectReference: {fileID: 0}
     - target: {fileID: 2244488018242131156, guid: aeb5e72c78a40344995e90ef2e3af112, type: 3}
       propertyPath: m_LocalPosition.z
@@ -105172,11 +105172,11 @@ SpriteRenderer:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1653288573}
   - {fileID: 1374486482}
   - {fileID: 1162152077}
   - {fileID: 892132906}
   - {fileID: 799532721}
-  - {fileID: 1653288573}
   - {fileID: 98150415}
   - {fileID: 1441565882}
   - {fileID: 913583371}
