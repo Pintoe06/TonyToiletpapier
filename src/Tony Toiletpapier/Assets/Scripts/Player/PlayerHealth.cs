@@ -95,7 +95,8 @@ public class PlayerHealth : MonoBehaviour
     }
     public void Death()
     {
-        SceneManager.LoadScene("SampleScene");
+        string currentSceneName = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentSceneName);
         if (CheckPoint != null)
         {
             CheckPoint.respawnOnPoint();
