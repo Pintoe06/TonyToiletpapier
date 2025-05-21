@@ -16,7 +16,7 @@ public class CheckpointQuestion : MonoBehaviour
 
     private QuestionList questionList;
     private Question currentQuestion;
-    private static bool QuestionDisplayed = false;
+    public static bool QuestionDisplayed = false;
     void Start()
     {
         QuestionScreen.SetActive(false);

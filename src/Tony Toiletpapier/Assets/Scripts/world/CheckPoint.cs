@@ -5,6 +5,8 @@ public class CheckPoint : MonoBehaviour
 {
     private Animator animator;
 
+    CheckpointQuestion CheckpointQuestion;
+
     private static Vector2 pointPosition;
     public static bool pointActive;
     public static CheckPoint instance;
@@ -56,6 +58,10 @@ public class CheckPoint : MonoBehaviour
         if (player != null && pointActive)
         {
             player.transform.position = pointPosition;
+        }
+        else if (player != null && !pointActive)
+        {
+            CheckpointQuestion.QuestionDisplayed = false;
         }
     }
 
