@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+
 public class PlayerHealth : MonoBehaviour
 {
     CheckPoint CheckPoint;
@@ -9,6 +10,8 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] public int maxHealth;
     [SerializeField] private float rayCastDistance;
     [SerializeField] private LayerMask EnemyLayer;
+    [SerializeField] private GameObject deathScreenPanel;
+
     private bool isHit;
     public int currentHealth;
     private int currentHearts = 0;
@@ -16,18 +19,29 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private float invincibilityTime = 1.1f;
     private float invincibilityTimer = 0f;
     private bool isInvincible = false;
+    private bool isDead = false;
+
     void Start()
     {
         CheckPoint = FindAnyObjectByType<CheckPoint>();
         currentHealth = maxHealth;
         UpdateHearts();
+
+        if (deathScreenPanel != null)
+        {
+            deathScreenPanel.SetActive(false);
+        }
     }
+
     void Update()
     {
+        if (isDead) return;
+
         Debug.DrawRay(transform.position, -transform.right * rayCastDistance, Color.red);
         Debug.DrawRay(transform.position, transform.right * rayCastDistance, Color.red);
         isHit = Physics2D.Raycast(transform.position, -transform.right, rayCastDistance, EnemyLayer) ||
                 Physics2D.Raycast(transform.position, transform.right, rayCastDistance, EnemyLayer);
+
         if (isInvincible)
         {
             invincibilityTimer -= Time.deltaTime;
@@ -36,37 +50,42 @@ public class PlayerHealth : MonoBehaviour
                 isInvincible = false;
             }
         }
+
         UpdateHearts();
     }
+
     public void TakeTrapDamage()
     {
         TakeDamage();
     }
+
     public void TakeDamage()
     {
-        if (!isInvincible)
+        if (!isInvincible && !isDead)
         {
             currentHealth--;
             isInvincible = true;
             invincibilityTimer = invincibilityTime;
+
             Animator animator = GetComponent<Animator>();
             if (animator != null)
             {
                 animator.SetTrigger("Hurt");
             }
+
             UpdateHearts();
+
             if (currentHealth < 1)
             {
                 Death();
             }
         }
     }
+
     private void UpdateHearts()
     {
-        // Debug log om te zien wat er gebeurt
         Debug.Log($"UpdateHearts called. CurrentHealth: {currentHealth}, CurrentHearts: {currentHearts}, MaxHealth: {maxHealth}");
 
-        // Verwijder overtollige hartjes
         while (currentHearts > currentHealth)
         {
             currentHearts--;
@@ -77,7 +96,6 @@ public class PlayerHealth : MonoBehaviour
             }
         }
 
-        // Voeg nieuwe hartjes toe
         while (currentHearts < currentHealth && currentHearts < maxHealth)
         {
             if (_heartPrefab != null && _heartContainer != null)
@@ -93,18 +111,52 @@ public class PlayerHealth : MonoBehaviour
             }
         }
     }
+
     public void Death()
     {
-        string currentSceneName = SceneManager.GetActiveScene().name;
-        SceneManager.LoadScene(currentSceneName);
-        if (CheckPoint != null)
-        {
-            CheckPoint.respawnOnPoint();
-        }
+        isDead = true;
+
         Animator animator = GetComponent<Animator>();
         if (animator != null)
         {
             animator.SetTrigger("Die");
+        }
+
+        Time.timeScale = 0f;
+
+        if (deathScreenPanel != null)
+        {
+            deathScreenPanel.SetActive(true);
+        }
+        else
+        {
+            Debug.LogError("Death Screen Panel is not assigned!");
+        }
+    }
+
+    public void RestartLevel()
+    {
+        Time.timeScale = 1f;
+        string currentSceneName = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentSceneName);
+    }
+
+    public void RespawnAtCheckpoint()
+    {
+        Time.timeScale = 1f;
+
+        if (deathScreenPanel != null)
+        {
+            deathScreenPanel.SetActive(false);
+        }
+
+        isDead = false;
+        currentHealth = maxHealth;
+        UpdateHearts();
+
+        if (CheckPoint != null)
+        {
+            CheckPoint.respawnOnPoint();
         }
     }
 }

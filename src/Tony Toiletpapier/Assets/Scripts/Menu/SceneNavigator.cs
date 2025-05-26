@@ -26,4 +26,17 @@ public class SceneNavigator : MonoBehaviour
         // Ga naar sample scene (level een)
         SceneManager.LoadScene("Level 1-1");
     }
+
+    public void RestartLevel()
+    {
+        Time.timeScale = 1f;
+        string currentSceneName = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentSceneName);
+    }
+
+    public void GoToTitleScreen()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("IntroScreen");
+    }
 }
