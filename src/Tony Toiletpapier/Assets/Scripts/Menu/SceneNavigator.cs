@@ -24,6 +24,6 @@ public class SceneNavigator : MonoBehaviour
     public void StartLevelEen()
     {
         // Ga naar sample scene (level een)
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene("Level 1-1");
     }
 }
