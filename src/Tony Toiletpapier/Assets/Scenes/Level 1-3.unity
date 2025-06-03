@@ -23662,7 +23662,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3253224044851759173, guid: 0861c301044f3d342ad92cf19b1e1d3f, type: 3}
+  m_Sprite: {fileID: 7605422557452617252, guid: b40f158ba9d677e41925a2b4e4904bd6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23797,7 +23797,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: hehexd
+  m_text: Tommy heeft de gevaarlijke bergweg getrotseerd! Alle obstakels op het kronkelige
+    pad heeft hij overwonnen. De wind waait steeds harder en de lucht wordt dunner.
+    Voor hem rijzen de hoge bergtoppen op, gehuld in mist en sneeuw. Het laatste
+    en moeilijkste deel van zijn avontuur begint nu. De bergen roepen! Tijd voor
+    de finale klim!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
@@ -24251,7 +24255,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Ga naar de stad! \u2192"
+  m_text: "Ga naar de bergtoppen!\u2192"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}

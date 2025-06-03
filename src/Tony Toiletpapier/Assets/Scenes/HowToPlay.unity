@@ -564,13 +564,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "HOE TE SPELEN\n\n* Bewegen: Gebruik de \u2190 en \u2192 pijltjestoetsen
-    om Tony te laten lopen.\n\n* Springen: Druk op de spatiebalk om over obstakels
+  m_text: "HOE TE SPELEN\n\n* Bewegen: Gebruik de \u2190 en \u2192  of A en D toetsen
+    om Tommy te laten lopen.\n\n* Springen: Druk op de spatiebalk om over obstakels
     te springen of vijanden te verslaan.\n\n* Levens verzamelen: Raap wc-rollen op
-    om extra levens te verdienen.\n\n* Punten scoren: Vind losliggend wc-papier om
-    je score te verhogen.\n\n* Checkpoints halen: Beantwoord duurzame vragen om door
-    te gaan.\n\n* Help Tony veilig bij de fabriek te komen en maak van oud papier
-    weer nieuw toiletpapier!\n\n"
+    om extra levens te verdienen.\n\n* Punten scoren: Vind losliggende blaadjes om
+    je score te verhogen.\n\n* Checkpoints halen: Beantwoord duurzame vragen om de
+    checkpoint te ontgrendelen.\n\n* Help Tommy veilig thuis komen.\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}

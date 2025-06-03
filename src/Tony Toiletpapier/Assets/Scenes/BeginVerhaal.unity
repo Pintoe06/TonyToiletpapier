@@ -368,7 +368,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -494, y: 395}
+  m_AnchoredPosition: {x: -665, y: 412}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &338430145
@@ -391,28 +391,33 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Tony''s Grote Spoeling
+  m_text: '
 
+    Tommy Toiletpapier leefde rustig op de badkamerplank.
 
-    Tony Toiletpapier leefde rustig op de badkamerplank.
+    Op een
+    dag - WOESH! Een windvlaag blies hem in de wc. PLONS!
 
-    Op
-    een dag - WOESH! Een windvlaag blies hem in de wc. PLONS!
-
-    Iemand drukte
-    op de spoelknop.
-
+    Iemand drukte op de
+    spoelknop.
 
     "Neeeeee!" riep Tony terwijl hij door de buizen suisde.
 
-    In
-    het riool zag Tony veel verdwaald toiletpapier.
 
-    "Ik ga ons allemaal redden!"
-    besloot hij dapper. "Terug naar de fabriek!"
 
-    Help jij Tony op zijn grote
-    avontuur?!'
+    Tommy
+    spoelde helemaal naar buiten - het bos in!
+
+    In het bos zag hij veel blaadjes
+    en wc-rollen liggen.
+
+    "Perfect! Ik verzamel blaadjes om nieuw toiletpapier
+    te maken, en wc-rollen voor extra levens!"
+
+
+
+    Help jij Tommy op zijn grote
+    avontuur door het bos, de stad, de bergweg en de bergen?!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
@@ -477,7 +482,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -1530.3628, w: 0}
+  m_margin: {x: 0, y: 0, z: -1392.7842, w: -724.3109}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

@@ -14065,7 +14065,7 @@ Transform:
   m_GameObject: {fileID: 1663393225}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 143.8, y: -2.2, z: 0}
+  m_LocalPosition: {x: 722, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -52931,6 +52931,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2378566843529330575, guid: f951d671af0b6864fbb1c86e03f52a05, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3571278149730965589, guid: f3f4d99ac3ac1e1468d7da89ef38b651, type: 3}
     - target: {fileID: 3632407124974901599, guid: f951d671af0b6864fbb1c86e03f52a05, type: 3}
       propertyPath: m_Name
       value: LevelScreen2
@@ -52941,7 +52945,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3775718061322487521, guid: f951d671af0b6864fbb1c86e03f52a05, type: 3}
       propertyPath: m_text
-      value: HHAHAHAHAHAH
+      value: "\rTommy heeft alle uitdagingen in de stad overwonnen! De straten zijn
+        weer schoon en de inwoners juichen hem toe. Maar zijn missie is nog niet
+        voorbij. Voor hem strekt zich de bergweg uit, kronkelend omhoog naar de mistige
+        toppen. Nieuwe avonturen wachten in de bergen! Tijd om de klim te beginnen!"
+      objectReference: {fileID: 0}
+    - target: {fileID: 5564824264905971442, guid: f951d671af0b6864fbb1c86e03f52a05, type: 3}
+      propertyPath: m_text
+      value: "Ga naar de bergwegen!\u2192"
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -36369,7 +36369,13 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: FInale
+  m_text: "Tommy heeft het gehaald! Hij heeft alle bergen overwonnen en staat nu
+    op de allerhoogste top. Met al zijn verzamelde blaadjes en wc-rollen heeft hij
+    genoeg materiaal om heel veel nieuw toiletpapier te maken! De wind draagt hem
+    zachtjes terug naar huis, waar hij een held is geworden. \r\n\r\n\"Wat een avontuur!\"
+    zucht Tommy tevreden. \"Van het bos, door de stad, over de bergweg tot aan de
+    bergtoppen - ik heb alles gezien!\"\r\n\r\nTommy's grote spoeling is compleet.
+    Tot het volgende avontuur!\r\n\r\n**GEFELICITEERD - JE HEBT HET SPEL UITGESPEELD!**"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
@@ -37850,7 +37856,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Ga naar de stad! \u2192"
+  m_text: "Ga naar titelscreen! \u2192"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
